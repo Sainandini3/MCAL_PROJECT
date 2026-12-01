@@ -48,7 +48,7 @@ Std_ReturnType Gpt_Hw_InitChannel(const Gpt_ChannelConfigType *ChannelPtr)
 
     for (Index = 0U; Index < RegisterCount; Index++)
     {
-        if (Gpt_HwRegisterMap[Index].HwChannel ==ChannelPtr->HwChannel)
+        if (Gpt_HwRegisterMap[Index].GptChannelID==ChannelPtr->GptChannelID)
         {
             *Gpt_HwRegisterMap[Index].ControlRegPtr|= (0U<<6);  //stop the timer
 
@@ -66,3 +66,5 @@ Std_ReturnType Gpt_Hw_InitChannel(const Gpt_ChannelConfigType *ChannelPtr)
 
     return E_NOT_OK;
 }
+
+

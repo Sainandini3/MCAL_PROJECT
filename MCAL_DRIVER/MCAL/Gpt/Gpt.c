@@ -46,7 +46,7 @@ static boolean Validate_Config(const Gpt_ConfigType* SelectedConfig)
                 return FALSE;
         }
 
-        switch(Channel_cfg->HwChannel)
+        switch(Channel_cfg->GptChannelID)
         {
             case GPT_HW_GPT12_T2:
             case GPT_HW_GPT12_T3:
@@ -135,16 +135,7 @@ void Gpt_StartTimer(Gpt_ChannelType Channel, Gpt_ValueType Value)
     case GPT_HW_GPT12_T5:   Check_Status(&T5CON); break;
     case GPT_HW_GPT12_T6:   Check_Status(&T6CON); break;
     }
-    /*
-    switch(Channel)
-    {
-        case GPT_HW_GPT12_T2:   T2CON |= (1U<<6);  break;
-        case GPT_HW_GPT12_T3:   T3CON |= (1U<<6);  break;
-        case GPT_HW_GPT12_T4:   T4CON |= (1U<<6);  break;
-        case GPT_HW_GPT12_T5:   T5CON |= (1U<<6);  break;
-        case GPT_HW_GPT12_T6:   T6CON |= (1U<<6);  break;
-    }
-   */
+
 
 }
 
@@ -170,15 +161,7 @@ void Gpt_StopTimer(Gpt_ChannelType Channel)
      case GPT_HW_GPT12_T6:  if(( T6CON &(1U<<6))!=0)   T6CON |= (0U<<6);  break;
 
     }
- /*   switch(Channel)
-    {
-        case GPT_HW_GPT12_T2:   T2CON |= (0U<<6);  break;
-        case GPT_HW_GPT12_T3:   T3CON |= (0U<<6);  break;
-        case GPT_HW_GPT12_T4:   T4CON |= (0U<<6);  break;
-        case GPT_HW_GPT12_T5:   T5CON |= (0U<<6);  break;
-        case GPT_HW_GPT12_T6:   T6CON |= (0U<<6);  break;
-    }
-*/
+
 
 }
 
@@ -237,7 +220,7 @@ void Gpt_EnableWakeup(Gpt_ChannelType Channel)
       for(uint32 index=0;index<SelectedConfig->NumberOfChannels;index++)
       {
           Channel_Config= &SelectedConfig->ChannelConfigPtr[index];
-          if(Channel_Config->GptChannelId == Channel && Channel_Config->EnableWakeup == TRUE)
+          if(Channel_Config->GptChannelID == Channel && Channel_Config->EnableWakeup == TRUE)
           {
 
           }
@@ -266,8 +249,8 @@ void Gpt_SetMode(Gpt_ModeType Mode)
              continue;
          }else
          {
-             Gpt_StartTimer(Channel_Config->GptChannelId,Channel_Config->TickValueMax);  //what value
-             Gpt_EnableWakeup(Channel_Config->GptChannelId); //which timer channel
+             Gpt_StartTimer(Channel_Config->GptChannelID,Channel_Config->TickValueMax);  //what value
+             Gpt_EnableWakeup(Channel_Config->GptChannelID); //which timer channel
          }
 
          if(Mode == SLEEP_MODE )
@@ -288,11 +271,12 @@ void Gpt_SetMode(Gpt_ModeType Mode)
                }*/
                if(Channel_Config->GptNotification!=NULL_PTR)
                {
-                   Gpt_EnableNotification(Channel_Config->GptChannelId); //which timer channel
+                   Gpt_EnableNotification(Channel_Config->GptChannelID); //which timer channel
                }
          }
     }
 }
+
 
 Gpt_ValueType Gpt_GetTimeElapsed(Gpt_ChannelType Channel)
 {
@@ -333,4 +317,6 @@ Gpt_ValueType Gpt_GetTimeRemaining(Gpt_ChannelType Channel)
        GPT_REPORT_ERROR(GPT_GETTIMEREMAINING_ID   , GPT_E_PARAM_CHANNEL);
        return 0;
     }
+    return 1;
 }
+

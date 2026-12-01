@@ -1,6 +1,6 @@
 	; Module start
 	.compiler_version	"TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler v1.1r8 Build 22011964"
-	.compiler_invocation	"ctc -f cc28024a --dep-file=MCAL/Gpt/Gpt.d -c99 --fp-model=3cflnrSTz -D__CPU__=tc39xb -D__CPU_TC39XB__ --core=tc1.6.2 --fp-model=+float -D__CPU__=tc39xb -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Configurations -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Includes -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\Infra -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\Infra\\\\Platform -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\Infra\\\\Platform\\\\Tricore -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\Infra\\\\Platform\\\\Tricore\\\\Compilers -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\Infra\\\\Sfr -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\Infra\\\\Sfr\\\\TC39xB -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\Infra\\\\Ssw -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\Infra\\\\Ssw\\\\TC3xx -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\Infra\\\\Ssw\\\\TC3xx\\\\Tricore -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\Service -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\Service\\\\CpuGeneric -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\Service\\\\CpuGeneric\\\\_Utilities -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Cpu -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Cpu\\\\Irq -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Cpu\\\\Std -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Cpu\\\\Trap -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Gtm -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Gtm\\\\Std -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Mtu -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Mtu\\\\Std -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Pms -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Pms\\\\Std -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Port -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Port\\\\Std -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Scu -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Scu\\\\Std -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Src -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Src\\\\Std -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\_Impl -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\_PinMap -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\_PinMap\\\\TC39xB -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\MCAL -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\MCAL\\\\Det -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\MCAL\\\\Dio -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\MCAL\\\\Gpt -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\MCAL\\\\Ocu -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\MCAL\\\\Port -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\MCU -g2 -w544 -w557 -w508 -t4 --language=+volatile -N0 -O0 -Y0 -Z0 --compact-max-size=200 --misrac-version=2012 -o MCAL/Gpt/Gpt.src ../MCAL/Gpt/Gpt.c"
+	.compiler_invocation	"ctc -f cc28544a --dep-file=MCAL/Gpt/Gpt.d -c99 --fp-model=3cflnrSTz -D__CPU__=tc39xb -D__CPU_TC39XB__ --core=tc1.6.2 --fp-model=+float -D__CPU__=tc39xb -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Configurations -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Includes -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\Infra -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\Infra\\\\Platform -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\Infra\\\\Platform\\\\Tricore -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\Infra\\\\Platform\\\\Tricore\\\\Compilers -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\Infra\\\\Sfr -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\Infra\\\\Sfr\\\\TC39xB -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\Infra\\\\Ssw -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\Infra\\\\Ssw\\\\TC3xx -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\Infra\\\\Ssw\\\\TC3xx\\\\Tricore -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\Service -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\Service\\\\CpuGeneric -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\Service\\\\CpuGeneric\\\\_Utilities -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Cpu -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Cpu\\\\Irq -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Cpu\\\\Std -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Cpu\\\\Trap -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Gtm -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Gtm\\\\Std -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Mtu -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Mtu\\\\Std -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Pms -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Pms\\\\Std -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Port -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Port\\\\Std -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Scu -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Scu\\\\Std -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Src -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\Src\\\\Std -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\_Impl -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\_PinMap -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\\\_PinMap\\\\TC39xB -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\MCAL -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\MCAL\\\\Det -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\MCAL\\\\Dio -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\MCAL\\\\Gpt -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\MCAL\\\\Ocu -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\MCAL\\\\Port -IC:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\MCU -g2 -w544 -w557 -w508 -t4 --language=+volatile -N0 -O0 -Y0 -Z0 --compact-max-size=200 --misrac-version=2012 -o MCAL/Gpt/Gpt.src ../MCAL/Gpt/Gpt.c"
 	.compiler_name		"ctc"
 	;source	'../MCAL/Gpt/Gpt.c'
 
@@ -12,32 +12,32 @@ $TC162
 	.align	2
 	
 ; Function Enable_Module
-.L137:
+.L144:
 Enable_Module:	.type	func
 	ld.w	d15,0xf0001800
-.L439:
+.L464:
 	insert	d15,d15,#0,#0,#1
 	st.w	0xf0001800,d15
-.L440:
+.L465:
 	ld.w	d15,0xf0001800
-.L441:
+.L466:
 	jnz.t	d15:1,.L2
-.L442:
+.L467:
 	mov	d2,#1
-.L443:
+.L468:
 	j	.L3
 .L2:
 	mov	d2,#0
-.L444:
+.L469:
 	j	.L4
 .L4:
 .L3:
 	ret
-.L265:
+.L281:
 	
 __Enable_Module_function_end:
 	.size	Enable_Module,__Enable_Module_function_end-Enable_Module
-.L206:
+.L220:
 	; End of function
 	
 	.sdecl	'.text.Gpt.Check_Status',code,cluster('Check_Status')
@@ -45,33 +45,33 @@ __Enable_Module_function_end:
 	.align	2
 	
 ; Function Check_Status
-.L139:
+.L146:
 Check_Status:	.type	func
 	ld.w	d15,[a4]
-.L449:
+.L474:
 	mov	d15,#0
 	jeq	d15,#0,.L5
 .L6:
 	j	.L7
 .L5:
 	ld.w	d15,[a4]
-.L450:
+.L475:
 	or	d15,#64
 	st.w	[a4],d15
-.L451:
+.L476:
 	movh.a	a15,#@his(Running)
 	lea	a15,[a15]@los(Running)
-.L452:
+.L477:
 	mov	d15,#1
-.L453:
+.L478:
 	st.b	[a15],d15
 .L7:
 	ret
-.L266:
+.L282:
 	
 __Check_Status_function_end:
 	.size	Check_Status,__Check_Status_function_end-Check_Status
-.L211:
+.L225:
 	; End of function
 	
 	.sdecl	'.text.Gpt.Validate_Config',code,cluster('Validate_Config')
@@ -79,42 +79,44 @@ __Check_Status_function_end:
 	.align	2
 	
 ; Function Validate_Config
-.L141:
+.L148:
 Validate_Config:	.type	func
+	mov.a	a15,#0
+.L292:
 	jz.a	a4,.L8
-.L402:
+.L427:
 	ld.bu	d15,[a4]4
-.L403:
+.L428:
 	jlt.u	d15,#1,.L9
-.L404:
+.L429:
 	ld.bu	d15,[a4]4
-.L405:
+.L430:
 	jge.u	d15,#2,.L10
-.L406:
+.L431:
 	ld.w	d15,[a4]
-.L407:
+.L432:
 	jne	d15,#0,.L11
 .L10:
 .L9:
 .L8:
 	mov	d2,#0
-.L408:
+.L433:
 	j	.L12
 .L11:
-	ld.bu	d15,0x4
-.L409:
+	ld.bu	d15,[a15]
+.L434:
 	mov	d0,#0
 	jeq	d15,d0,.L13
-.L410:
+.L435:
 	mov	d0,#1
 	jeq	d15,d0,.L14
-.L411:
+.L436:
 	mov	d0,#2
 	jeq	d15,d0,.L15
-.L412:
+.L437:
 	mov	d0,#3
 	jeq	d15,d0,.L16
-.L413:
+.L438:
 	mov	d0,#4
 	jeq	d15,d0,.L17
 	j	.L18
@@ -126,59 +128,59 @@ Validate_Config:	.type	func
 	j	.L19
 .L18:
 	mov	d2,#0
-.L414:
+.L439:
 	j	.L20
 .L19:
 	mov	d0,#0
-.L276:
+.L293:
 	j	.L21
 .L22:
 	ld.a	a15,[a4]
-.L415:
-	mul	d15,d0,#24
+.L440:
+	mul	d15,d0,#20
 	addsc.a	a15,a15,d15,#0
-.L277:
-	ld.w	d15,[a15]6
-.L416:
+.L294:
+	ld.w	d15,[a15]2
+.L441:
 	jlt.u	d15,#0,.L23
-.L417:
-	ld.w	d15,[a15]6
-.L418:
+.L442:
+	ld.w	d15,[a15]2
+.L443:
 	mov.u	d1,#65535
-.L419:
+.L444:
 	jge.u	d1,d15,.L24
 .L23:
 	mov	d2,#0
-.L420:
+.L445:
 	j	.L25
 .L24:
-	ld.bu	d15,[a15]5
-.L421:
+	ld.bu	d15,[a15]1
+.L446:
 	jeq	d15,#0,.L26
-.L422:
-	ld.bu	d15,[a15]5
-.L423:
+.L447:
+	ld.bu	d15,[a15]1
+.L448:
 	jeq	d15,#1,.L27
-.L424:
+.L449:
 	mov	d2,#0
-.L425:
+.L450:
 	j	.L28
 .L27:
 .L26:
-	ld.bu	d15,[a15]14
-.L426:
+	ld.bu	d15,[a15]10
+.L451:
 	jeq	d15,#0,.L29
-.L427:
-	ld.bu	d15,[a15]14
-.L428:
+.L452:
+	ld.bu	d15,[a15]10
+.L453:
 	jeq	d15,#1,.L30
-.L429:
-	ld.bu	d15,[a15]14
-.L430:
+.L454:
+	ld.bu	d15,[a15]10
+.L455:
 	jeq	d15,#2,.L31
-.L431:
+.L456:
 	mov	d2,#0
-.L432:
+.L457:
 	j	.L32
 .L31:
 .L30:
@@ -186,11 +188,11 @@ Validate_Config:	.type	func
 	add	d0,#1
 .L21:
 	mov	d15,#1
-.L433:
+.L458:
 	jlt.u	d0,d15,.L22
-.L263:
+.L279:
 	mov	d2,#1
-.L434:
+.L459:
 	j	.L33
 .L33:
 .L32:
@@ -199,11 +201,11 @@ Validate_Config:	.type	func
 .L20:
 .L12:
 	ret
-.L260:
+.L276:
 	
 __Validate_Config_function_end:
 	.size	Validate_Config,__Validate_Config_function_end-Validate_Config
-.L201:
+.L215:
 	; End of function
 	
 	.sdecl	'.text.Gpt.Gpt_Init',code,cluster('Gpt_Init')
@@ -212,34 +214,34 @@ __Validate_Config_function_end:
 	
 	.global	Gpt_Init
 ; Function Gpt_Init
-.L143:
+.L150:
 Gpt_Init:	.type	func
 	mov.aa	a15,a4
-.L279:
+.L296:
 	mov.aa	a4,a15
 	call	Validate_Config
-.L278:
+.L295:
 	jne	d2,#0,.L34
 .L35:
 	j	.L36
 .L34:
 	call	Enable_Module
-.L310:
+.L327:
 	jne	d2,#0,.L37
 .L38:
 	j	.L39
 .L37:
 	mov	d8,#0
-.L281:
+.L298:
 	j	.L40
 .L41:
 	ld.a	a2,[a15]
-.L311:
-	mul	d15,d8,#24
+.L328:
+	mul	d15,d8,#20
 	addsc.a	a4,a2,d15,#0
-.L282:
+.L299:
 	call	Gpt_Hw_InitChannel
-.L283:
+.L300:
 	jeq	d2,#0,.L42
 .L43:
 	j	.L44
@@ -247,25 +249,25 @@ Gpt_Init:	.type	func
 	add	d8,#1
 .L40:
 	ld.bu	d15,[a15]4
-.L312:
+.L329:
 	jlt.u	d8,d15,.L41
-.L229:
+.L243:
 	movh.a	a15,#@his(Gpt_Init_Status)
-.L280:
+.L297:
 	lea	a15,[a15]@los(Gpt_Init_Status)
-.L313:
+.L330:
 	mov	d15,#1
-.L314:
+.L331:
 	st.b	[a15],d15
 .L44:
 .L39:
 .L36:
 	ret
-.L223:
+.L237:
 	
 __Gpt_Init_function_end:
 	.size	Gpt_Init,__Gpt_Init_function_end-Gpt_Init
-.L166:
+.L175:
 	; End of function
 	
 	.sdecl	'.text.Gpt.Gpt_StartTimer',code,cluster('Gpt_StartTimer')
@@ -274,12 +276,12 @@ __Gpt_Init_function_end:
 	
 	.global	Gpt_StartTimer
 ; Function Gpt_StartTimer
-.L145:
+.L152:
 Gpt_StartTimer:	.type	func
 	movh.a	a15,#@his(Gpt_Init_Status)
 	lea	a15,[a15]@los(Gpt_Init_Status)
 	ld.bu	d15,[a15]
-.L319:
+.L344:
 	jne	d15,#0,.L45
 .L46:
 	j	.L47
@@ -289,52 +291,52 @@ Gpt_StartTimer:	.type	func
 	j	.L50
 .L48:
 	jge.u	d5,#0,.L51
-.L320:
+.L345:
 	mov.u	d15,#65535
-.L321:
+.L346:
 	jge.u	d15,d5,.L52
 .L53:
 .L52:
 .L51:
 	mov	d15,#0
 	jeq	d15,d4,.L54
-.L322:
+.L347:
 	mov	d15,#1
 	jeq	d15,d4,.L55
-.L323:
+.L348:
 	mov	d15,#2
 	jeq	d15,d4,.L56
-.L324:
+.L349:
 	mov	d15,#3
 	jeq	d15,d4,.L57
-.L325:
+.L350:
 	mov	d15,#4
 	jeq	d15,d4,.L58
 	j	.L59
 .L54:
 	lea	a4,0xf0001810
 	call	Check_Status
-.L284:
+.L301:
 	j	.L60
 .L55:
 	lea	a4,0xf0001814
 	call	Check_Status
-.L285:
+.L302:
 	j	.L61
 .L56:
 	lea	a4,0xf0001818
 	call	Check_Status
-.L286:
+.L303:
 	j	.L62
 .L57:
 	lea	a4,0xf000181c
 	call	Check_Status
-.L287:
+.L304:
 	j	.L63
 .L58:
 	lea	a4,0xf0001820
 	call	Check_Status
-.L288:
+.L305:
 	j	.L64
 .L59:
 .L64:
@@ -345,11 +347,11 @@ Gpt_StartTimer:	.type	func
 .L50:
 .L47:
 	ret
-.L232:
+.L249:
 	
 __Gpt_StartTimer_function_end:
 	.size	Gpt_StartTimer,__Gpt_StartTimer_function_end-Gpt_StartTimer
-.L171:
+.L185:
 	; End of function
 	
 	.sdecl	'.text.Gpt.Gpt_StopTimer',code,cluster('Gpt_StopTimer')
@@ -358,12 +360,12 @@ __Gpt_StartTimer_function_end:
 	
 	.global	Gpt_StopTimer
 ; Function Gpt_StopTimer
-.L147:
+.L154:
 Gpt_StopTimer:	.type	func
 	movh.a	a15,#@his(Gpt_Init_Status)
 	lea	a15,[a15]@los(Gpt_Init_Status)
 	ld.bu	d15,[a15]
-.L330:
+.L355:
 	jne	d15,#0,.L65
 .L66:
 	j	.L67
@@ -374,66 +376,66 @@ Gpt_StopTimer:	.type	func
 .L68:
 	mov	d15,#0
 	jeq	d15,d4,.L71
-.L331:
+.L356:
 	mov	d15,#1
 	jeq	d15,d4,.L72
-.L332:
+.L357:
 	mov	d15,#2
 	jeq	d15,d4,.L73
-.L333:
+.L358:
 	mov	d15,#3
 	jeq	d15,d4,.L74
-.L334:
+.L359:
 	mov	d15,#4
 	jeq	d15,d4,.L75
 	j	.L76
 .L71:
 	ld.w	d15,0xf0001810
-.L335:
+.L360:
 	jz.t	d15:6,.L77
-.L336:
+.L361:
 	ld.w	d15,0xf0001810
-.L337:
+.L362:
 	st.w	0xf0001810,d15
 .L77:
 	j	.L78
 .L72:
 	ld.w	d15,0xf0001814
-.L338:
+.L363:
 	jz.t	d15:6,.L79
-.L339:
+.L364:
 	ld.w	d15,0xf0001814
-.L340:
+.L365:
 	st.w	0xf0001814,d15
 .L79:
 	j	.L80
 .L73:
 	ld.w	d15,0xf0001818
-.L341:
+.L366:
 	jz.t	d15:6,.L81
-.L342:
+.L367:
 	ld.w	d15,0xf0001818
-.L343:
+.L368:
 	st.w	0xf0001818,d15
 .L81:
 	j	.L82
 .L74:
 	ld.w	d15,0xf000181c
-.L344:
+.L369:
 	jz.t	d15:6,.L83
-.L345:
+.L370:
 	ld.w	d15,0xf000181c
-.L346:
+.L371:
 	st.w	0xf000181c,d15
 .L83:
 	j	.L84
 .L75:
 	ld.w	d15,0xf0001820
-.L347:
+.L372:
 	jz.t	d15:6,.L85
-.L348:
+.L373:
 	ld.w	d15,0xf0001820
-.L349:
+.L374:
 	st.w	0xf0001820,d15
 .L85:
 	j	.L86
@@ -446,11 +448,11 @@ Gpt_StopTimer:	.type	func
 .L70:
 .L67:
 	ret
-.L236:
+.L252:
 	
 __Gpt_StopTimer_function_end:
 	.size	Gpt_StopTimer,__Gpt_StopTimer_function_end-Gpt_StopTimer
-.L176:
+.L190:
 	; End of function
 	
 	.sdecl	'.text.Gpt.Gpt_EnableNotification',code,cluster('Gpt_EnableNotification')
@@ -459,12 +461,12 @@ __Gpt_StopTimer_function_end:
 	
 	.global	Gpt_EnableNotification
 ; Function Gpt_EnableNotification
-.L149:
+.L156:
 Gpt_EnableNotification:	.type	func
 	movh.a	a15,#@his(Gpt_Init_Status)
 	lea	a15,[a15]@los(Gpt_Init_Status)
 	ld.bu	d15,[a15]
-.L354:
+.L379:
 	jeq	d15,#1,.L87
 .L88:
 	j	.L89
@@ -474,26 +476,26 @@ Gpt_EnableNotification:	.type	func
 	j	.L92
 .L90:
 	movh.a	a15,#@his(Gpt_Config)
-.L289:
+.L306:
 	lea	a15,[a15]@los(Gpt_Config)
-.L242:
+.L258:
 	mov	d0,#0
-.L290:
+.L307:
 	j	.L93
 .L94:
 	add	d0,#1
 .L93:
 	ld.bu	d15,[a15]4
-.L355:
+.L380:
 	jlt.u	d0,d15,.L94
 .L92:
 .L89:
 	ret
-.L238:
+.L254:
 	
 __Gpt_EnableNotification_function_end:
 	.size	Gpt_EnableNotification,__Gpt_EnableNotification_function_end-Gpt_EnableNotification
-.L181:
+.L195:
 	; End of function
 	
 	.sdecl	'.text.Gpt.Gpt_DisableNotification',code,cluster('Gpt_DisableNotification')
@@ -502,12 +504,12 @@ __Gpt_EnableNotification_function_end:
 	
 	.global	Gpt_DisableNotification
 ; Function Gpt_DisableNotification
-.L151:
+.L158:
 Gpt_DisableNotification:	.type	func
 	movh.a	a15,#@his(Gpt_Init_Status)
 	lea	a15,[a15]@los(Gpt_Init_Status)
 	ld.bu	d15,[a15]
-.L360:
+.L385:
 	jeq	d15,#1,.L95
 .L96:
 	j	.L97
@@ -519,11 +521,11 @@ Gpt_DisableNotification:	.type	func
 .L100:
 .L97:
 	ret
-.L244:
+.L260:
 	
 __Gpt_DisableNotification_function_end:
 	.size	Gpt_DisableNotification,__Gpt_DisableNotification_function_end-Gpt_DisableNotification
-.L186:
+.L200:
 	; End of function
 	
 	.sdecl	'.text.Gpt.Gpt_EnableWakeup',code,cluster('Gpt_EnableWakeup')
@@ -532,12 +534,12 @@ __Gpt_DisableNotification_function_end:
 	
 	.global	Gpt_EnableWakeup
 ; Function Gpt_EnableWakeup
-.L153:
+.L160:
 Gpt_EnableWakeup:	.type	func
 	movh.a	a15,#@his(Gpt_Init_Status)
 	lea	a15,[a15]@los(Gpt_Init_Status)
 	ld.bu	d15,[a15]
-.L392:
+.L417:
 	jeq	d15,#1,.L101
 .L102:
 	j	.L103
@@ -546,41 +548,41 @@ Gpt_EnableWakeup:	.type	func
 .L105:
 	j	.L106
 .L104:
-	movh.a	a15,#@his(Gpt_Config)
-.L291:
-	lea	a15,[a15]@los(Gpt_Config)
-.L257:
+	movh.a	a2,#@his(Gpt_Config)
+.L308:
+	lea	a2,[a2]@los(Gpt_Config)
+.L273:
 	mov	d0,#0
-.L292:
+.L309:
 	j	.L107
 .L108:
-	ld.a	a2,[a15]
-.L393:
-	mul	d15,d0,#24
-	addsc.a	a2,a2,d15,#0
-.L293:
-	ld.w	d15,[a2]
-.L394:
+	ld.a	a15,[a2]
+.L418:
+	mul	d15,d0,#20
+	addsc.a	a15,a15,d15,#0
+.L310:
+	ld.bu	d15,[a15]
+.L419:
 	jne	d15,d4,.L109
-.L395:
-	ld.bu	d15,[a2]16
-.L396:
+.L420:
+	ld.bu	d15,[a15]12
+.L421:
 	jne	d15,#1,.L110
 .L110:
 .L109:
 	add	d0,#1
 .L107:
-	ld.bu	d15,[a15]4
-.L397:
+	ld.bu	d15,[a2]4
+.L422:
 	jlt.u	d0,d15,.L108
 .L106:
 .L103:
 	ret
-.L253:
+.L269:
 	
 __Gpt_EnableWakeup_function_end:
 	.size	Gpt_EnableWakeup,__Gpt_EnableWakeup_function_end-Gpt_EnableWakeup
-.L196:
+.L210:
 	; End of function
 	
 	.sdecl	'.text.Gpt.Gpt_SetMode',code,cluster('Gpt_SetMode')
@@ -589,91 +591,91 @@ __Gpt_EnableWakeup_function_end:
 	
 	.global	Gpt_SetMode
 ; Function Gpt_SetMode
-.L155:
+.L162:
 Gpt_SetMode:	.type	func
 	mov	d8,d4
-.L294:
+.L311:
 	movh.a	a15,#@his(Gpt_Init_Status)
 	lea	a15,[a15]@los(Gpt_Init_Status)
 	ld.bu	d15,[a15]
-.L365:
+.L390:
 	jeq	d15,#1,.L111
 .L112:
 	j	.L113
 .L111:
 	jeq	d8,#1,.L114
-.L366:
+.L391:
 	jeq	d8,#0,.L115
 .L116:
 .L115:
 .L114:
 	movh.a	a12,#@his(Gpt_Config)
-.L295:
+.L312:
 	lea	a12,[a12]@los(Gpt_Config)
-.L251:
+.L267:
 	mov	d9,#0
-.L296:
+.L313:
 	j	.L117
 .L118:
 	ld.a	a2,[a12]
-.L367:
-	mul	d15,d9,#24
+.L392:
+	mul	d15,d9,#20
 	addsc.a	a15,a2,d15,#0
-.L297:
-	ld.bu	d15,[a15]16
-.L368:
+.L314:
+	ld.bu	d15,[a15]12
+.L393:
 	jne	d15,#0,.L119
-.L369:
+.L394:
 	j	.L120
 .L119:
-	ld.w	d4,[a15]
-.L370:
-	ld.w	d5,[a15]6
+	ld.bu	d4,[a15]
+.L395:
+	ld.w	d5,[a15]2
 	call	Gpt_StartTimer
-.L371:
-	ld.w	d4,[a15]
+.L396:
+	ld.bu	d4,[a15]
 	call	Gpt_EnableWakeup
-.L372:
+.L397:
 	jne	d8,#1,.L121
-.L373:
+.L398:
 	ld.w	d0,0xf0001800
-.L374:
+.L399:
 	insert	d0,d0,#0,#3,#1
 	st.w	0xf0001800,d0
-.L375:
-	ld.bu	d15,[a15]16
-.L376:
+.L400:
+	ld.bu	d15,[a15]12
+.L401:
 	jne	d15,#0,.L122
-.L377:
+.L402:
 	movh.a	a2,#@his(Running)
 	lea	a2,[a2]@los(Running)
 	ld.bu	d15,[a2]
-.L378:
+.L403:
 	jne	d15,#1,.L123
-.L379:
+.L404:
 	movh.a	a15,#@his(Running)
-.L298:
+.L315:
 	lea	a15,[a15]@los(Running)
-.L380:
+.L405:
 	mov	d15,#0
-.L381:
+.L406:
 	st.b	[a15],d15
-.L382:
+.L407:
 	movh.a	a15,#@his(Stopped)
 	lea	a15,[a15]@los(Stopped)
-.L383:
+.L408:
 	mov	d15,#1
-.L384:
+.L409:
 	st.b	[a15],d15
 .L123:
 .L122:
 	j	.L124
 .L121:
-	ld.w	d15,[a15]20
-.L385:
+	ld.w	d15,[a15]16
+.L410:
 	jeq	d15,#0,.L125
-.L386:
-	ld.w	d4,[a15]
+.L411:
+	ld.bu	d4,[a15]
 	call	Gpt_EnableNotification
 .L125:
 .L124:
@@ -681,15 +683,15 @@ Gpt_SetMode:	.type	func
 	add	d9,#1
 .L117:
 	ld.bu	d15,[a12]4
-.L387:
+.L412:
 	jlt.u	d9,d15,.L118
 .L113:
 	ret
-.L246:
+.L262:
 	
 __Gpt_SetMode_function_end:
 	.size	Gpt_SetMode,__Gpt_SetMode_function_end-Gpt_SetMode
-.L191:
+.L205:
 	; End of function
 	
 	.sdecl	'.text.Gpt.Gpt_GetTimeElapsed',code,cluster('Gpt_GetTimeElapsed')
@@ -698,59 +700,97 @@ __Gpt_SetMode_function_end:
 	
 	.global	Gpt_GetTimeElapsed
 ; Function Gpt_GetTimeElapsed
-.L157:
+.L164:
 Gpt_GetTimeElapsed:	.type	func
 	movh.a	a15,#@his(Gpt_Init_Status)
 	lea	a15,[a15]@los(Gpt_Init_Status)
 	ld.bu	d15,[a15]
-.L458:
+.L483:
 	jeq	d15,#1,.L126
 .L127:
 	mov	d2,#0
-.L459:
+.L484:
 	j	.L128
 .L126:
 	jlt.u	d4,#5,.L129
 .L130:
 	mov	d2,#0
-.L460:
+.L485:
 	j	.L131
 .L129:
 	movh.a	a2,#@his(Gpt_Config)
-.L299:
+.L316:
 	lea	a2,[a2]@los(Gpt_Config)
-.L273:
+.L289:
 	mov	d0,#0
-.L300:
+.L317:
 	j	.L132
 .L133:
 	ld.a	a15,[a2]
-.L461:
-	mul	d15,d0,#24
+.L486:
+	mul	d15,d0,#20
 	addsc.a	a15,a15,d15,#0
-.L301:
-	ld.bu	d15,[a15]5
-.L462:
+.L318:
+	ld.bu	d15,[a15]1
+.L487:
 	jne	d15,#1,.L134
 .L134:
 	add	d0,#1
 .L132:
 	ld.bu	d15,[a2]4
-.L463:
+.L488:
 	jlt.u	d0,d15,.L133
-.L274:
+.L290:
 	mov	d2,#1
-.L464:
+.L489:
 	j	.L135
 .L135:
 .L131:
 .L128:
 	ret
-.L269:
+.L285:
 	
 __Gpt_GetTimeElapsed_function_end:
 	.size	Gpt_GetTimeElapsed,__Gpt_GetTimeElapsed_function_end-Gpt_GetTimeElapsed
-.L216:
+.L230:
+	; End of function
+	
+	.sdecl	'.text.Gpt.Gpt_GetTimeRemaining',code,cluster('Gpt_GetTimeRemaining')
+	.sect	'.text.Gpt.Gpt_GetTimeRemaining'
+	.align	2
+	
+	.global	Gpt_GetTimeRemaining
+; Function Gpt_GetTimeRemaining
+.L166:
+Gpt_GetTimeRemaining:	.type	func
+	movh.a	a15,#@his(Gpt_Init_Status)
+	lea	a15,[a15]@los(Gpt_Init_Status)
+	ld.bu	d15,[a15]
+.L336:
+	jeq	d15,#1,.L136
+.L137:
+	mov	d2,#0
+.L337:
+	j	.L138
+.L136:
+	jlt.u	d4,#5,.L139
+.L140:
+	mov	d2,#0
+.L338:
+	j	.L141
+.L139:
+	mov	d2,#1
+.L339:
+	j	.L142
+.L142:
+.L141:
+.L138:
+	ret
+.L247:
+	
+__Gpt_GetTimeRemaining_function_end:
+	.size	Gpt_GetTimeRemaining,__Gpt_GetTimeRemaining_function_end-Gpt_GetTimeRemaining
+.L180:
 	; End of function
 	
 	.sdecl	'.data.Gpt.Gpt_Init_Status',data,cluster('Gpt_Init_Status')
@@ -785,184 +825,176 @@ Stopped:	.type	object
 	.calls	'Gpt_DisableNotification','',0
 	.calls	'Gpt_EnableWakeup','',0
 	.calls	'Gpt_SetMode','',0
+	.calls	'Gpt_GetTimeElapsed','',0
 	.extern	Gpt_Config
 	.extern	Gpt_Hw_InitChannel
-	.calls	'Gpt_GetTimeElapsed','',0
+	.calls	'Gpt_GetTimeRemaining','',0
 	.sdecl	'.debug_info',debug
 	.sect	'.debug_info'
-.L159:
-	.word	1380
+.L168:
+	.word	1292
 	.half	3
-	.word	.L160
+	.word	.L169
 	.byte	4
-.L158:
+.L167:
 	.byte	1
 	.byte	'../MCAL/Gpt/Gpt.c',0
 	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
 	.byte	'C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\\TriCore Debug (TASKING)\\',0,12,1
-	.word	.L161
-.L230:
-	.byte	2
-	.byte	'unsigned long int',0,4,7,3,1,66,9,1,4
-	.byte	'GPT_HW_GPT12_T2',0,0,4
-	.byte	'GPT_HW_GPT12_T3',0,1,4
-	.byte	'GPT_HW_GPT12_T4',0,2,4
-	.byte	'GPT_HW_GPT12_T5',0,3,4
-	.byte	'GPT_HW_GPT12_T6',0,4,0,3,1,59,9,1,4
-	.byte	'GPT_CH_MODE_CONTINUOUS',0,0,4
-	.byte	'GPT_CH_MODE_ONESHOT',0,1,0,3,1,79,9,1,4
-	.byte	'GPT_T3_INPUT_NONE',0,0,4
-	.byte	'GPT_T3_INPUT_A',0,1,4
-	.byte	'GPT_T3_INPUT_B',0,2,0,3,1,86,9,1,4
-	.byte	'GPT_T3_OUTPUT_NONE',0,0,4
-	.byte	'GPT_T3_OUTPUT_P10_6',0,1,4
+	.word	.L170
+	.byte	2,1,66,9,1,3
+	.byte	'GPT_HW_GPT12_T2',0,0,3
+	.byte	'GPT_HW_GPT12_T3',0,1,3
+	.byte	'GPT_HW_GPT12_T4',0,2,3
+	.byte	'GPT_HW_GPT12_T5',0,3,3
+	.byte	'GPT_HW_GPT12_T6',0,4,0,2,1,59,9,1,3
+	.byte	'GPT_CH_MODE_CONTINUOUS',0,0,3
+	.byte	'GPT_CH_MODE_ONESHOT',0,1,0
+.L244:
+	.byte	4
+	.byte	'unsigned long int',0,4,7,2,1,77,9,1,3
+	.byte	'GPT_T3_INPUT_NONE',0,0,3
+	.byte	'GPT_T3_INPUT_A',0,1,3
+	.byte	'GPT_T3_INPUT_B',0,2,0,2,1,84,9,1,3
+	.byte	'GPT_T3_OUTPUT_NONE',0,0,3
+	.byte	'GPT_T3_OUTPUT_P10_6',0,1,3
 	.byte	'GPT_T3_OUTPUT_P21_6',0,2,0
-.L259:
-	.byte	2
+.L275:
+	.byte	4
 	.byte	'unsigned char',0,1,8,5,1,1,6
 	.word	508
-	.byte	7,1,97,9,24,8
-	.byte	'GptChannelId',0
+	.byte	7,1,92,9,20,8
+	.byte	'GptChannelID',0
 	.word	190
-	.byte	4,2,35,0,8
-	.byte	'HwChannel',0
-	.word	211
-	.byte	1,2,35,4,8
+	.byte	1,2,35,0,8
 	.byte	'GptChannelMode',0
-	.word	307
-	.byte	1,2,35,5,8
+	.word	286
+	.byte	1,2,35,1,8
 	.byte	'TickValueMax',0
-	.word	190
-	.byte	4,2,35,6,8
+	.word	339
+	.byte	4,2,35,2,8
 	.byte	'TickFrequency',0
-	.word	190
-	.byte	4,2,35,10,8
+	.word	339
+	.byte	4,2,35,6,8
 	.byte	'InputSelection',0
 	.word	360
-	.byte	1,2,35,14,8
+	.byte	1,2,35,10,8
 	.byte	'OutputSelection',0
 	.word	420
-	.byte	1,2,35,15,8
+	.byte	1,2,35,11,8
 	.byte	'EnableWakeup',0
 	.word	491
-	.byte	1,2,35,16,8
+	.byte	1,2,35,12,8
 	.byte	'GptNotification',0
 	.word	511
-	.byte	4,2,35,20,0,9
+	.byte	4,2,35,16,0,9
 	.word	516
-.L227:
+.L241:
 	.byte	6
-	.word	728
-	.byte	7,1,121,9,8,8
+	.word	709
+	.byte	7,1,115,9,8,8
 	.byte	'ChannelConfigPtr',0
-	.word	733
+	.word	714
 	.byte	4,2,35,0,8
 	.byte	'NumberOfChannels',0
 	.word	491
 	.byte	1,2,35,4,0,9
-	.word	738
-.L224:
+	.word	719
+.L238:
 	.byte	6
-	.word	796
-.L233:
-	.byte	2
+	.word	777
+.L246:
+	.byte	4
 	.byte	'unsigned int',0,4,7
-.L247:
-	.byte	3,1,130,1,9,1,4
-	.byte	'NORMAL_MODE',0,0,4
+.L263:
+	.byte	2,1,124,9,1,3
+	.byte	'NORMAL_MODE',0,0,3
 	.byte	'SLEEP_MODE',0,1,0,10
 	.byte	'Gpt_Hw_InitChannel',0,2,16,16
 	.word	491
 	.byte	1,1,1,1,11
 	.byte	'ChannelPtr',0,2,16,64
-	.word	733
+	.word	714
 	.byte	0,12
-	.word	806
-.L267:
+	.word	787
+.L283:
 	.byte	6
-	.word	907
-	.byte	2
+	.word	887
+	.byte	4
 	.byte	'short int',0,2,5,13
 	.byte	'__wchar_t',0,3,1,1
-	.word	917
+	.word	897
 	.byte	13
 	.byte	'__size_t',0,3,1,1
-	.word	806
-	.byte	2
+	.word	787
+	.byte	4
 	.byte	'int',0,4,5,13
 	.byte	'__ptrdiff_t',0,3,1,1
-	.word	965
+	.word	945
 	.byte	14,1,6
-	.word	992
+	.word	972
 	.byte	13
 	.byte	'__codeptr',0,3,1,1
-	.word	994
+	.word	974
 	.byte	13
 	.byte	'boolean',0,4,104,29
 	.word	491
 	.byte	13
 	.byte	'uint8',0,4,108,29
 	.word	491
-	.byte	2
+	.byte	4
 	.byte	'unsigned short int',0,2,7,13
 	.byte	'uint16',0,4,112,29
-	.word	1047
+	.word	1027
 	.byte	13
 	.byte	'uint32',0,4,116,29
-	.word	190
-	.byte	2
-	.byte	'unsigned long long int',0,8,7,13
-	.byte	'uint64',0,4,121,29
-	.word	1099
+	.word	339
 	.byte	13
 	.byte	'Std_ReturnType',0,5,7,17
 	.word	491
 	.byte	13
 	.byte	'GptChannelMode',0,1,64,2
-	.word	307
+	.word	286
 	.byte	13
-	.byte	'Gpt_HwChannelType',0,1,73,2
-	.word	211
-	.byte	13
-	.byte	'GptChannelId',0,1,77,16
+	.byte	'GptChannelId',0,1,73,2
 	.word	190
 	.byte	13
-	.byte	'Gpt_T3InputType',0,1,84,3
+	.byte	'Gpt_T3InputType',0,1,82,3
 	.word	360
 	.byte	13
-	.byte	'Gpt_T3OutputType',0,1,91,3
+	.byte	'Gpt_T3OutputType',0,1,89,3
 	.word	420
 	.byte	13
-	.byte	'Gpt_ChannelConfigType',0,1,109,2
+	.byte	'Gpt_ChannelConfigType',0,1,103,2
 	.word	516
 	.byte	13
-	.byte	'Gpt_ConfigType',0,1,125,2
-	.word	738
+	.byte	'Gpt_ConfigType',0,1,119,2
+	.word	719
 	.byte	9
-	.word	738
+	.word	719
 	.byte	15
-	.byte	'Gpt_Config',0,1,127,29
-	.word	1335
+	.byte	'Gpt_Config',0,1,121,29
+	.word	1248
 	.byte	1,1,13
-	.byte	'Gpt_ModeType',0,1,133,1,2
-	.word	822
+	.byte	'Gpt_ModeType',0,1,127,2
+	.word	803
 	.byte	0
 	.sdecl	'.debug_abbrev',debug
 	.sect	'.debug_abbrev'
-.L160:
-	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,16,6,0,0,2,36,0,3,8,11,15,62,15,0,0,3,4,1,58,15,59,15,57,15,11,15
-	.byte	0,0,4,40,0,3,8,28,13,0,0,5,21,0,54,15,39,12,0,0,6,15,0,73,19,0,0,7,19,1,58,15,59,15,57,15,11,15,0,0,8
+.L169:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,16,6,0,0,2,4,1,58,15,59,15,57,15,11,15,0,0,3,40,0,3,8,28,13,0,0,4
+	.byte	36,0,3,8,11,15,62,15,0,0,5,21,0,54,15,39,12,0,0,6,15,0,73,19,0,0,7,19,1,58,15,59,15,57,15,11,15,0,0,8
 	.byte	13,0,3,8,73,19,11,15,56,9,0,0,9,38,0,73,19,0,0,10,46,1,3,8,58,15,59,15,57,15,73,19,54,15,39,12,63,12,60
 	.byte	12,0,0,11,5,0,3,8,58,15,59,15,57,15,73,19,0,0,12,53,0,73,19,0,0,13,22,0,3,8,58,15,59,15,57,15,73,19,0
 	.byte	0,14,21,0,54,15,0,0,15,52,0,3,8,58,15,59,15,57,15,73,19,63,12,60,12,0,0,0
 	.sdecl	'.debug_line',debug
 	.sect	'.debug_line'
-.L161:
-	.word	.L303-.L302
-.L302:
+.L170:
+	.word	.L320-.L319
+.L319:
 	.half	3
-	.word	.L305-.L304
-.L304:
+	.word	.L322-.L321
+.L321:
 	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
 	.byte	'C:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\MCAL\\Gpt\\Gpt.h',0,0,0,0
 	.byte	'C:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\MCAL\\Gpt\\Gpt_Hw.h',0,0,0,0
@@ -970,155 +1002,223 @@ Stopped:	.type	object
 	.byte	'C:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\\\Libraries\\\\iLLD\\\\TC3xx\\\\Tricore\\Cpu\\Std\\Platform_Types.h',0
 	.byte	0,0,0
 	.byte	'C:\\\\Users\\\\Admin\\\\AURIX-v1.10.36-workspace\\\\MCAL_DRIVER\\Includes\\Std_Types.h',0,0,0,0,0
-.L305:
-.L303:
+.L322:
+.L320:
 	.sdecl	'.debug_info',debug,cluster('Gpt_Init')
 	.sect	'.debug_info'
-.L162:
+.L171:
 	.word	336
 	.half	3
-	.word	.L163
+	.word	.L172
 	.byte	4,1
 	.byte	'../MCAL/Gpt/Gpt.c',0
 	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
 	.byte	'C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\\TriCore Debug (TASKING)\\',0,12,1
-	.word	.L165,.L164
+	.word	.L174,.L173
 	.byte	2
-	.word	.L158
+	.word	.L167
 	.byte	3
 	.byte	'Gpt_Init',0,1,82,6,1,1,1
-	.word	.L143,.L223,.L142
+	.word	.L150,.L237,.L149
 	.byte	4
 	.byte	'ConfigPtr',0,1,82,37
-	.word	.L224,.L225
+	.word	.L238,.L239
 	.byte	5
-	.word	.L143,.L223
+	.word	.L150,.L237
 	.byte	6
 	.byte	'SelectedConfig',0,1,84,27
-	.word	.L224,.L226
+	.word	.L238,.L240
 	.byte	6
 	.byte	'Channel_cfg',0,1,85,34
-	.word	.L227,.L228
+	.word	.L241,.L242
 	.byte	5
-	.word	.L37,.L229
+	.word	.L37,.L243
 	.byte	6
 	.byte	'index',0,1,100,16
-	.word	.L230,.L231
+	.word	.L244,.L245
 	.byte	0,0,0,0
 	.sdecl	'.debug_abbrev',debug,cluster('Gpt_Init')
 	.sect	'.debug_abbrev'
-.L163:
+.L172:
 	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
 	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
 	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
 	.sdecl	'.debug_line',debug,cluster('Gpt_Init')
 	.sect	'.debug_line'
-.L164:
-	.word	.L307-.L306
-.L306:
+.L173:
+	.word	.L324-.L323
+.L323:
 	.half	3
-	.word	.L309-.L308
-.L308:
+	.word	.L326-.L325
+.L325:
 	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
 	.byte	'../MCAL/Gpt/Gpt.c',0,0,0,0,0
-.L309:
+.L326:
 	.byte	5,6,7,0,5,2
-	.word	.L143
+	.word	.L150
 	.byte	3,209,0,1,5,24,9
-	.half	.L279-.L143
+	.half	.L296-.L150
 	.byte	3,7,1,5,5,9
-	.half	.L278-.L279
+	.half	.L295-.L296
 	.byte	1,5,9,7,9
-	.half	.L35-.L278
+	.half	.L35-.L295
 	.byte	3,3,1,5,21,9
 	.half	.L34-.L35
 	.byte	3,2,1,5,5,9
-	.half	.L310-.L34
+	.half	.L327-.L34
 	.byte	1,5,9,7,9
-	.half	.L38-.L310
+	.half	.L38-.L327
 	.byte	3,3,1,5,21,9
 	.half	.L37-.L38
 	.byte	3,3,1,5,63,9
-	.half	.L281-.L37
+	.half	.L298-.L37
 	.byte	1,5,38,9
-	.half	.L41-.L281
+	.half	.L41-.L298
 	.byte	3,2,1,5,56,9
-	.half	.L311-.L41
+	.half	.L328-.L41
 	.byte	1,5,31,9
-	.half	.L282-.L311
+	.half	.L299-.L328
 	.byte	3,1,1,5,9,9
-	.half	.L283-.L282
+	.half	.L300-.L299
 	.byte	1,5,14,7,9
-	.half	.L43-.L283
+	.half	.L43-.L300
 	.byte	3,3,1,5,69,9
 	.half	.L42-.L43
 	.byte	3,122,1,5,45,9
 	.half	.L40-.L42
 	.byte	1,5,63,9
-	.half	.L312-.L40
+	.half	.L329-.L40
 	.byte	1,5,5,7,9
-	.half	.L229-.L312
+	.half	.L243-.L329
 	.byte	3,10,1,5,22,9
-	.half	.L313-.L229
+	.half	.L330-.L243
 	.byte	1,5,21,9
-	.half	.L314-.L313
+	.half	.L331-.L330
 	.byte	1,5,1,9
-	.half	.L36-.L314
+	.half	.L36-.L331
 	.byte	3,1,1,7,9
-	.half	.L166-.L36
+	.half	.L175-.L36
 	.byte	0,1,1
-.L307:
+.L324:
 	.sdecl	'.debug_ranges',debug,cluster('Gpt_Init')
 	.sect	'.debug_ranges'
-.L165:
-	.word	-1,.L143,0,.L166-.L143,0,0
-	.sdecl	'.debug_info',debug,cluster('Gpt_StartTimer')
+.L174:
+	.word	-1,.L150,0,.L175-.L150,0,0
+	.sdecl	'.debug_info',debug,cluster('Gpt_GetTimeRemaining')
 	.sect	'.debug_info'
-.L167:
-	.word	278
+.L176:
+	.word	272
 	.half	3
-	.word	.L168
+	.word	.L177
 	.byte	4,1
 	.byte	'../MCAL/Gpt/Gpt.c',0
 	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
 	.byte	'C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\\TriCore Debug (TASKING)\\',0,12,1
-	.word	.L170,.L169
+	.word	.L179,.L178
 	.byte	2
-	.word	.L158
+	.word	.L167
+	.byte	3
+	.byte	'Gpt_GetTimeRemaining',0,1,180,2,15
+	.word	.L246
+	.byte	1,1,1
+	.word	.L166,.L247,.L165
+	.byte	4
+	.byte	'Channel',0,1,180,2,52
+	.word	.L246,.L248
+	.byte	5
+	.word	.L166,.L247
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('Gpt_GetTimeRemaining')
+	.sect	'.debug_abbrev'
+.L177:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('Gpt_GetTimeRemaining')
+	.sect	'.debug_line'
+.L178:
+	.word	.L333-.L332
+.L332:
+	.half	3
+	.word	.L335-.L334
+.L334:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../MCAL/Gpt/Gpt.c',0,0,0,0,0
+.L335:
+	.byte	5,9,7,0,5,2
+	.word	.L166
+	.byte	3,181,2,1,5,5,9
+	.half	.L336-.L166
+	.byte	1,5,15,7,9
+	.half	.L137-.L336
+	.byte	3,3,1,5,8,9
+	.half	.L337-.L137
+	.byte	1,5,5,9
+	.half	.L136-.L337
+	.byte	3,2,1,5,15,7,9
+	.half	.L140-.L136
+	.byte	3,3,1,5,8,9
+	.half	.L338-.L140
+	.byte	1,5,12,9
+	.half	.L139-.L338
+	.byte	3,2,1,5,5,9
+	.half	.L339-.L139
+	.byte	1,5,1,9
+	.half	.L138-.L339
+	.byte	3,1,1,7,9
+	.half	.L180-.L138
+	.byte	0,1,1
+.L333:
+	.sdecl	'.debug_ranges',debug,cluster('Gpt_GetTimeRemaining')
+	.sect	'.debug_ranges'
+.L179:
+	.word	-1,.L166,0,.L180-.L166,0,0
+	.sdecl	'.debug_info',debug,cluster('Gpt_StartTimer')
+	.sect	'.debug_info'
+.L181:
+	.word	278
+	.half	3
+	.word	.L182
+	.byte	4,1
+	.byte	'../MCAL/Gpt/Gpt.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\\TriCore Debug (TASKING)\\',0,12,1
+	.word	.L184,.L183
+	.byte	2
+	.word	.L167
 	.byte	3
 	.byte	'Gpt_StartTimer',0,1,113,6,1,1,1
-	.word	.L145,.L232,.L144
+	.word	.L152,.L249,.L151
 	.byte	4
 	.byte	'Channel',0,1,113,37
-	.word	.L233,.L234
+	.word	.L246,.L250
 	.byte	4
 	.byte	'Value',0,1,113,60
-	.word	.L233,.L235
+	.word	.L246,.L251
 	.byte	5
-	.word	.L145,.L232
+	.word	.L152,.L249
 	.byte	0,0
 	.sdecl	'.debug_abbrev',debug,cluster('Gpt_StartTimer')
 	.sect	'.debug_abbrev'
-.L168:
+.L182:
 	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
 	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
 	.sdecl	'.debug_line',debug,cluster('Gpt_StartTimer')
 	.sect	'.debug_line'
-.L169:
-	.word	.L316-.L315
-.L315:
+.L183:
+	.word	.L341-.L340
+.L340:
 	.half	3
-	.word	.L318-.L317
-.L317:
+	.word	.L343-.L342
+.L342:
 	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
 	.byte	'../MCAL/Gpt/Gpt.c',0,0,0,0,0
-.L318:
+.L343:
 	.byte	5,8,7,0,5,2
-	.word	.L145
+	.word	.L152
 	.byte	3,242,0,1,5,5,9
-	.half	.L319-.L145
+	.half	.L344-.L152
 	.byte	1,5,9,7,9
-	.half	.L46-.L319
+	.half	.L46-.L344
 	.byte	3,3,1,5,5,9
 	.half	.L45-.L46
 	.byte	3,3,1,5,9,7,9
@@ -1126,93 +1226,93 @@ Stopped:	.type	object
 	.byte	3,3,1,5,8,9
 	.half	.L48-.L49
 	.byte	3,2,1,5,25,7,9
-	.half	.L320-.L48
+	.half	.L345-.L48
 	.byte	1,5,24,9
-	.half	.L321-.L320
+	.half	.L346-.L345
 	.byte	1,5,10,7,9
-	.half	.L51-.L321
+	.half	.L51-.L346
 	.byte	3,6,1,9
-	.half	.L322-.L51
+	.half	.L347-.L51
 	.byte	3,1,1,9
-	.half	.L323-.L322
+	.half	.L348-.L347
 	.byte	3,1,1,9
-	.half	.L324-.L323
+	.half	.L349-.L348
 	.byte	3,1,1,9
-	.half	.L325-.L324
+	.half	.L350-.L349
 	.byte	3,1,1,5,43,9
-	.half	.L54-.L325
+	.half	.L54-.L350
 	.byte	3,124,1,5,51,9
-	.half	.L284-.L54
+	.half	.L301-.L54
 	.byte	1,5,43,9
-	.half	.L55-.L284
+	.half	.L55-.L301
 	.byte	3,1,1,5,51,9
-	.half	.L285-.L55
+	.half	.L302-.L55
 	.byte	1,5,43,9
-	.half	.L56-.L285
+	.half	.L56-.L302
 	.byte	3,1,1,5,51,9
-	.half	.L286-.L56
+	.half	.L303-.L56
 	.byte	1,5,43,9
-	.half	.L57-.L286
+	.half	.L57-.L303
 	.byte	3,1,1,5,51,9
-	.half	.L287-.L57
+	.half	.L304-.L57
 	.byte	1,5,43,9
-	.half	.L58-.L287
+	.half	.L58-.L304
 	.byte	3,1,1,5,51,9
-	.half	.L288-.L58
+	.half	.L305-.L58
 	.byte	1,5,1,9
-	.half	.L47-.L288
-	.byte	3,13,1,7,9
-	.half	.L171-.L47
+	.half	.L47-.L305
+	.byte	3,4,1,7,9
+	.half	.L185-.L47
 	.byte	0,1,1
-.L316:
+.L341:
 	.sdecl	'.debug_ranges',debug,cluster('Gpt_StartTimer')
 	.sect	'.debug_ranges'
-.L170:
-	.word	-1,.L145,0,.L171-.L145,0,0
+.L184:
+	.word	-1,.L152,0,.L185-.L152,0,0
 	.sdecl	'.debug_info',debug,cluster('Gpt_StopTimer')
 	.sect	'.debug_info'
-.L172:
+.L186:
 	.word	261
 	.half	3
-	.word	.L173
+	.word	.L187
 	.byte	4,1
 	.byte	'../MCAL/Gpt/Gpt.c',0
 	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
 	.byte	'C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\\TriCore Debug (TASKING)\\',0,12,1
-	.word	.L175,.L174
+	.word	.L189,.L188
 	.byte	2
-	.word	.L158
+	.word	.L167
 	.byte	3
-	.byte	'Gpt_StopTimer',0,1,151,1,6,1,1,1
-	.word	.L147,.L236,.L146
+	.byte	'Gpt_StopTimer',0,1,142,1,6,1,1,1
+	.word	.L154,.L252,.L153
 	.byte	4
-	.byte	'Channel',0,1,151,1,36
-	.word	.L233,.L237
+	.byte	'Channel',0,1,142,1,36
+	.word	.L246,.L253
 	.byte	5
-	.word	.L147,.L236
+	.word	.L154,.L252
 	.byte	0,0
 	.sdecl	'.debug_abbrev',debug,cluster('Gpt_StopTimer')
 	.sect	'.debug_abbrev'
-.L173:
+.L187:
 	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
 	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
 	.sdecl	'.debug_line',debug,cluster('Gpt_StopTimer')
 	.sect	'.debug_line'
-.L174:
-	.word	.L327-.L326
-.L326:
+.L188:
+	.word	.L352-.L351
+.L351:
 	.half	3
-	.word	.L329-.L328
-.L328:
+	.word	.L354-.L353
+.L353:
 	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
 	.byte	'../MCAL/Gpt/Gpt.c',0,0,0,0,0
-.L329:
+.L354:
 	.byte	5,8,7,0,5,2
-	.word	.L147
-	.byte	3,152,1,1,5,5,9
-	.half	.L330-.L147
+	.word	.L154
+	.byte	3,143,1,1,5,5,9
+	.half	.L355-.L154
 	.byte	1,5,9,7,9
-	.half	.L66-.L330
+	.half	.L66-.L355
 	.byte	3,3,1,5,5,9
 	.half	.L65-.L66
 	.byte	3,3,1,5,9,7,9
@@ -1220,131 +1320,131 @@ Stopped:	.type	object
 	.byte	3,3,1,5,11,9
 	.half	.L68-.L69
 	.byte	3,4,1,9
-	.half	.L331-.L68
+	.half	.L356-.L68
 	.byte	3,1,1,9
-	.half	.L332-.L331
+	.half	.L357-.L356
 	.byte	3,1,1,9
-	.half	.L333-.L332
+	.half	.L358-.L357
 	.byte	3,1,1,9
-	.half	.L334-.L333
+	.half	.L359-.L358
 	.byte	3,1,1,5,34,9
-	.half	.L71-.L334
+	.half	.L71-.L359
 	.byte	3,124,1,5,29,9
-	.half	.L335-.L71
+	.half	.L360-.L71
 	.byte	1,5,56,7,9
-	.half	.L336-.L335
+	.half	.L361-.L360
 	.byte	1,5,62,9
-	.half	.L337-.L336
+	.half	.L362-.L361
 	.byte	1,5,75,9
-	.half	.L77-.L337
+	.half	.L77-.L362
 	.byte	1,5,34,9
 	.half	.L72-.L77
 	.byte	3,1,1,5,29,9
-	.half	.L338-.L72
+	.half	.L363-.L72
 	.byte	1,5,56,7,9
-	.half	.L339-.L338
+	.half	.L364-.L363
 	.byte	1,5,62,9
-	.half	.L340-.L339
+	.half	.L365-.L364
 	.byte	1,5,75,9
-	.half	.L79-.L340
+	.half	.L79-.L365
 	.byte	1,5,34,9
 	.half	.L73-.L79
 	.byte	3,1,1,5,29,9
-	.half	.L341-.L73
+	.half	.L366-.L73
 	.byte	1,5,56,7,9
-	.half	.L342-.L341
+	.half	.L367-.L366
 	.byte	1,5,62,9
-	.half	.L343-.L342
+	.half	.L368-.L367
 	.byte	1,5,75,9
-	.half	.L81-.L343
+	.half	.L81-.L368
 	.byte	1,5,34,9
 	.half	.L74-.L81
 	.byte	3,1,1,5,29,9
-	.half	.L344-.L74
+	.half	.L369-.L74
 	.byte	1,5,56,7,9
-	.half	.L345-.L344
+	.half	.L370-.L369
 	.byte	1,5,62,9
-	.half	.L346-.L345
+	.half	.L371-.L370
 	.byte	1,5,75,9
-	.half	.L83-.L346
+	.half	.L83-.L371
 	.byte	1,5,34,9
 	.half	.L75-.L83
 	.byte	3,1,1,5,29,9
-	.half	.L347-.L75
+	.half	.L372-.L75
 	.byte	1,5,56,7,9
-	.half	.L348-.L347
+	.half	.L373-.L372
 	.byte	1,5,62,9
-	.half	.L349-.L348
+	.half	.L374-.L373
 	.byte	1,5,75,9
-	.half	.L85-.L349
+	.half	.L85-.L374
 	.byte	1,5,1,9
 	.half	.L67-.L85
-	.byte	3,13,1,7,9
-	.half	.L176-.L67
+	.byte	3,5,1,7,9
+	.half	.L190-.L67
 	.byte	0,1,1
-.L327:
+.L352:
 	.sdecl	'.debug_ranges',debug,cluster('Gpt_StopTimer')
 	.sect	'.debug_ranges'
-.L175:
-	.word	-1,.L147,0,.L176-.L147,0,0
+.L189:
+	.word	-1,.L154,0,.L190-.L154,0,0
 	.sdecl	'.debug_info',debug,cluster('Gpt_EnableNotification')
 	.sect	'.debug_info'
-.L177:
+.L191:
 	.word	363
 	.half	3
-	.word	.L178
+	.word	.L192
 	.byte	4,1
 	.byte	'../MCAL/Gpt/Gpt.c',0
 	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
 	.byte	'C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\\TriCore Debug (TASKING)\\',0,12,1
-	.word	.L180,.L179
+	.word	.L194,.L193
 	.byte	2
-	.word	.L158
+	.word	.L167
 	.byte	3
-	.byte	'Gpt_EnableNotification',0,1,185,1,6,1,1,1
-	.word	.L149,.L238,.L148
+	.byte	'Gpt_EnableNotification',0,1,168,1,6,1,1,1
+	.word	.L156,.L254,.L155
 	.byte	4
-	.byte	'Channel',0,1,185,1,45
-	.word	.L233,.L239
+	.byte	'Channel',0,1,168,1,45
+	.word	.L246,.L255
 	.byte	5
-	.word	.L149,.L238
+	.word	.L156,.L254
 	.byte	5
-	.word	.L90,.L238
+	.word	.L90,.L254
 	.byte	6
-	.byte	'SelectedConfig',0,1,198,1,27
-	.word	.L224,.L240
+	.byte	'SelectedConfig',0,1,181,1,27
+	.word	.L238,.L256
 	.byte	6
-	.byte	'Channel_cfg',0,1,199,1,34
-	.word	.L227,.L241
+	.byte	'Channel_cfg',0,1,182,1,34
+	.word	.L241,.L257
 	.byte	5
-	.word	.L242,.L89
+	.word	.L258,.L89
 	.byte	6
-	.byte	'index',0,1,201,1,16
-	.word	.L230,.L243
+	.byte	'index',0,1,184,1,16
+	.word	.L244,.L259
 	.byte	0,0,0,0,0
 	.sdecl	'.debug_abbrev',debug,cluster('Gpt_EnableNotification')
 	.sect	'.debug_abbrev'
-.L178:
+.L192:
 	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
 	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
 	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
 	.sdecl	'.debug_line',debug,cluster('Gpt_EnableNotification')
 	.sect	'.debug_line'
-.L179:
-	.word	.L351-.L350
-.L350:
+.L193:
+	.word	.L376-.L375
+.L375:
 	.half	3
-	.word	.L353-.L352
-.L352:
+	.word	.L378-.L377
+.L377:
 	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
 	.byte	'../MCAL/Gpt/Gpt.c',0,0,0,0,0
-.L353:
+.L378:
 	.byte	5,9,7,0,5,2
-	.word	.L149
-	.byte	3,186,1,1,5,5,9
-	.half	.L354-.L149
+	.word	.L156
+	.byte	3,169,1,1,5,5,9
+	.half	.L379-.L156
 	.byte	1,5,11,7,9
-	.half	.L88-.L354
+	.half	.L88-.L379
 	.byte	3,3,1,5,5,9
 	.half	.L87-.L88
 	.byte	3,3,1,5,13,7,9
@@ -1352,69 +1452,69 @@ Stopped:	.type	object
 	.byte	3,3,1,5,44,9
 	.half	.L90-.L91
 	.byte	3,2,1,5,21,9
-	.half	.L242-.L90
+	.half	.L258-.L90
 	.byte	3,3,1,5,62,9
-	.half	.L290-.L242
+	.half	.L307-.L258
 	.byte	1,5,68,9
-	.half	.L94-.L290
+	.half	.L94-.L307
 	.byte	1,5,44,9
 	.half	.L93-.L94
 	.byte	1,5,62,9
-	.half	.L355-.L93
+	.half	.L380-.L93
 	.byte	1,5,1,7,9
-	.half	.L89-.L355
+	.half	.L89-.L380
 	.byte	3,5,1,7,9
-	.half	.L181-.L89
+	.half	.L195-.L89
 	.byte	0,1,1
-.L351:
+.L376:
 	.sdecl	'.debug_ranges',debug,cluster('Gpt_EnableNotification')
 	.sect	'.debug_ranges'
-.L180:
-	.word	-1,.L149,0,.L181-.L149,0,0
+.L194:
+	.word	-1,.L156,0,.L195-.L156,0,0
 	.sdecl	'.debug_info',debug,cluster('Gpt_DisableNotification')
 	.sect	'.debug_info'
-.L182:
+.L196:
 	.word	271
 	.half	3
-	.word	.L183
+	.word	.L197
 	.byte	4,1
 	.byte	'../MCAL/Gpt/Gpt.c',0
 	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
 	.byte	'C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\\TriCore Debug (TASKING)\\',0,12,1
-	.word	.L185,.L184
+	.word	.L199,.L198
 	.byte	2
-	.word	.L158
+	.word	.L167
 	.byte	3
-	.byte	'Gpt_DisableNotification',0,1,208,1,6,1,1,1
-	.word	.L151,.L244,.L150
+	.byte	'Gpt_DisableNotification',0,1,191,1,6,1,1,1
+	.word	.L158,.L260,.L157
 	.byte	4
-	.byte	'Channel',0,1,208,1,46
-	.word	.L233,.L245
+	.byte	'Channel',0,1,191,1,46
+	.word	.L246,.L261
 	.byte	5
-	.word	.L151,.L244
+	.word	.L158,.L260
 	.byte	0,0
 	.sdecl	'.debug_abbrev',debug,cluster('Gpt_DisableNotification')
 	.sect	'.debug_abbrev'
-.L183:
+.L197:
 	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
 	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
 	.sdecl	'.debug_line',debug,cluster('Gpt_DisableNotification')
 	.sect	'.debug_line'
-.L184:
-	.word	.L357-.L356
-.L356:
+.L198:
+	.word	.L382-.L381
+.L381:
 	.half	3
-	.word	.L359-.L358
-.L358:
+	.word	.L384-.L383
+.L383:
 	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
 	.byte	'../MCAL/Gpt/Gpt.c',0,0,0,0,0
-.L359:
+.L384:
 	.byte	5,9,7,0,5,2
-	.word	.L151
-	.byte	3,209,1,1,5,5,9
-	.half	.L360-.L151
+	.word	.L158
+	.byte	3,192,1,1,5,5,9
+	.half	.L385-.L158
 	.byte	1,5,7,7,9
-	.half	.L96-.L360
+	.half	.L96-.L385
 	.byte	3,3,1,5,5,9
 	.half	.L95-.L96
 	.byte	3,2,1,5,7,7,9
@@ -1422,207 +1522,207 @@ Stopped:	.type	object
 	.byte	3,3,1,5,1,9
 	.half	.L97-.L99
 	.byte	3,3,1,7,9
-	.half	.L186-.L97
+	.half	.L200-.L97
 	.byte	0,1,1
-.L357:
+.L382:
 	.sdecl	'.debug_ranges',debug,cluster('Gpt_DisableNotification')
 	.sect	'.debug_ranges'
-.L185:
-	.word	-1,.L151,0,.L186-.L151,0,0
+.L199:
+	.word	-1,.L158,0,.L200-.L158,0,0
 	.sdecl	'.debug_info',debug,cluster('Gpt_SetMode')
 	.sect	'.debug_info'
-.L187:
+.L201:
 	.word	352
 	.half	3
-	.word	.L188
+	.word	.L202
 	.byte	4,1
 	.byte	'../MCAL/Gpt/Gpt.c',0
 	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
 	.byte	'C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\\TriCore Debug (TASKING)\\',0,12,1
-	.word	.L190,.L189
+	.word	.L204,.L203
 	.byte	2
-	.word	.L158
+	.word	.L167
 	.byte	3
-	.byte	'Gpt_SetMode',0,1,247,1,6,1,1,1
-	.word	.L155,.L246,.L154
+	.byte	'Gpt_SetMode',0,1,230,1,6,1,1,1
+	.word	.L162,.L262,.L161
 	.byte	4
-	.byte	'Mode',0,1,247,1,31
-	.word	.L247,.L248
+	.byte	'Mode',0,1,230,1,31
+	.word	.L263,.L264
 	.byte	5
-	.word	.L155,.L246
+	.word	.L162,.L262
 	.byte	5
-	.word	.L114,.L246
+	.word	.L114,.L262
 	.byte	6
-	.byte	'SelectedConfig',0,1,131,2,27
-	.word	.L224,.L249
+	.byte	'SelectedConfig',0,1,242,1,27
+	.word	.L238,.L265
 	.byte	6
-	.byte	'Channel_Config',0,1,132,2,34
-	.word	.L227,.L250
+	.byte	'Channel_Config',0,1,243,1,34
+	.word	.L241,.L266
 	.byte	5
-	.word	.L251,.L113
+	.word	.L267,.L113
 	.byte	6
-	.byte	'index',0,1,133,2,16
-	.word	.L230,.L252
+	.byte	'index',0,1,244,1,16
+	.word	.L244,.L268
 	.byte	0,0,0,0,0
 	.sdecl	'.debug_abbrev',debug,cluster('Gpt_SetMode')
 	.sect	'.debug_abbrev'
-.L188:
+.L202:
 	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
 	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
 	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
 	.sdecl	'.debug_line',debug,cluster('Gpt_SetMode')
 	.sect	'.debug_line'
-.L189:
-	.word	.L362-.L361
-.L361:
+.L203:
+	.word	.L387-.L386
+.L386:
 	.half	3
-	.word	.L364-.L363
-.L363:
+	.word	.L389-.L388
+.L388:
 	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
 	.byte	'../MCAL/Gpt/Gpt.c',0,0,0,0,0
-.L364:
+.L389:
 	.byte	5,6,7,0,5,2
-	.word	.L155
-	.byte	3,246,1,1,5,9,9
-	.half	.L294-.L155
+	.word	.L162
+	.byte	3,229,1,1,5,9,9
+	.half	.L311-.L162
 	.byte	3,2,1,5,5,9
-	.half	.L365-.L294
+	.half	.L390-.L311
 	.byte	1,5,9,7,9
-	.half	.L112-.L365
+	.half	.L112-.L390
 	.byte	3,3,1,5,8,9
 	.half	.L111-.L112
 	.byte	3,3,1,5,35,7,9
-	.half	.L366-.L111
+	.half	.L391-.L111
 	.byte	1,5,43,7,9
-	.half	.L114-.L366
+	.half	.L114-.L391
 	.byte	3,4,1,5,21,9
-	.half	.L251-.L114
+	.half	.L267-.L114
 	.byte	3,2,1,5,62,9
-	.half	.L296-.L251
+	.half	.L313-.L267
 	.byte	1,5,41,9
-	.half	.L118-.L296
+	.half	.L118-.L313
 	.byte	3,2,1,5,59,9
-	.half	.L367-.L118
+	.half	.L392-.L118
 	.byte	1,5,28,9
-	.half	.L297-.L367
+	.half	.L314-.L392
 	.byte	3,1,1,5,10,9
-	.half	.L368-.L297
+	.half	.L393-.L314
 	.byte	1,5,14,7,9
-	.half	.L369-.L368
+	.half	.L394-.L393
 	.byte	3,2,1,5,43,9
-	.half	.L119-.L369
+	.half	.L119-.L394
 	.byte	3,3,1,5,72,9
-	.half	.L370-.L119
+	.half	.L395-.L119
 	.byte	1,5,45,9
-	.half	.L371-.L370
+	.half	.L396-.L395
 	.byte	3,1,1,5,10,9
-	.half	.L372-.L371
+	.half	.L397-.L396
 	.byte	3,3,1,5,15,7,9
-	.half	.L373-.L372
+	.half	.L398-.L397
 	.byte	3,3,1,5,18,9
-	.half	.L374-.L373
+	.half	.L399-.L398
 	.byte	1,5,32,9
-	.half	.L375-.L374
+	.half	.L400-.L399
 	.byte	3,1,1,5,18,9
-	.half	.L376-.L375
+	.half	.L401-.L400
 	.byte	1,5,60,7,9
-	.half	.L377-.L376
+	.half	.L402-.L401
 	.byte	1,5,67,9
-	.half	.L378-.L377
+	.half	.L403-.L402
 	.byte	1,5,19,7,9
-	.half	.L379-.L378
+	.half	.L404-.L403
 	.byte	3,2,1,5,29,9
-	.half	.L380-.L379
+	.half	.L405-.L404
 	.byte	1,5,27,9
-	.half	.L381-.L380
+	.half	.L406-.L405
 	.byte	1,5,19,9
-	.half	.L382-.L381
+	.half	.L407-.L406
 	.byte	3,1,1,5,29,9
-	.half	.L383-.L382
+	.half	.L408-.L407
 	.byte	1,5,27,9
-	.half	.L384-.L383
+	.half	.L409-.L408
 	.byte	1,5,73,9
-	.half	.L122-.L384
+	.half	.L122-.L409
 	.byte	3,125,1,5,33,9
 	.half	.L121-.L122
 	.byte	3,12,1,5,16,9
-	.half	.L385-.L121
+	.half	.L410-.L121
 	.byte	1,5,57,7,9
-	.half	.L386-.L385
+	.half	.L411-.L410
 	.byte	3,2,1,5,68,9
-	.half	.L120-.L386
+	.half	.L120-.L411
 	.byte	3,98,1,5,44,9
 	.half	.L117-.L120
 	.byte	1,5,62,9
-	.half	.L387-.L117
+	.half	.L412-.L117
 	.byte	1,5,1,7,9
-	.half	.L113-.L387
+	.half	.L113-.L412
 	.byte	3,34,1,7,9
-	.half	.L191-.L113
+	.half	.L205-.L113
 	.byte	0,1,1
-.L362:
+.L387:
 	.sdecl	'.debug_ranges',debug,cluster('Gpt_SetMode')
 	.sect	'.debug_ranges'
-.L190:
-	.word	-1,.L155,0,.L191-.L155,0,0
+.L204:
+	.word	-1,.L162,0,.L205-.L162,0,0
 	.sdecl	'.debug_info',debug,cluster('Gpt_EnableWakeup')
 	.sect	'.debug_info'
-.L192:
+.L206:
 	.word	360
 	.half	3
-	.word	.L193
+	.word	.L207
 	.byte	4,1
 	.byte	'../MCAL/Gpt/Gpt.c',0
 	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
 	.byte	'C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\\TriCore Debug (TASKING)\\',0,12,1
-	.word	.L195,.L194
+	.word	.L209,.L208
 	.byte	2
-	.word	.L158
+	.word	.L167
 	.byte	3
-	.byte	'Gpt_EnableWakeup',0,1,223,1,6,1,1,1
-	.word	.L153,.L253,.L152
+	.byte	'Gpt_EnableWakeup',0,1,206,1,6,1,1,1
+	.word	.L160,.L269,.L159
 	.byte	4
-	.byte	'Channel',0,1,223,1,39
-	.word	.L233,.L254
+	.byte	'Channel',0,1,206,1,39
+	.word	.L246,.L270
 	.byte	5
-	.word	.L153,.L253
+	.word	.L160,.L269
 	.byte	5
-	.word	.L104,.L253
+	.word	.L104,.L269
 	.byte	6
-	.byte	'SelectedConfig',0,1,235,1,27
-	.word	.L224,.L255
+	.byte	'SelectedConfig',0,1,218,1,27
+	.word	.L238,.L271
 	.byte	6
-	.byte	'Channel_Config',0,1,236,1,34
-	.word	.L227,.L256
+	.byte	'Channel_Config',0,1,219,1,34
+	.word	.L241,.L272
 	.byte	5
-	.word	.L257,.L103
+	.word	.L273,.L103
 	.byte	6
-	.byte	'index',0,1,237,1,18
-	.word	.L230,.L258
+	.byte	'index',0,1,220,1,18
+	.word	.L244,.L274
 	.byte	0,0,0,0,0
 	.sdecl	'.debug_abbrev',debug,cluster('Gpt_EnableWakeup')
 	.sect	'.debug_abbrev'
-.L193:
+.L207:
 	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
 	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
 	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
 	.sdecl	'.debug_line',debug,cluster('Gpt_EnableWakeup')
 	.sect	'.debug_line'
-.L194:
-	.word	.L389-.L388
-.L388:
+.L208:
+	.word	.L414-.L413
+.L413:
 	.half	3
-	.word	.L391-.L390
-.L390:
+	.word	.L416-.L415
+.L415:
 	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
 	.byte	'../MCAL/Gpt/Gpt.c',0,0,0,0,0
-.L391:
+.L416:
 	.byte	5,9,7,0,5,2
-	.word	.L153
-	.byte	3,224,1,1,5,5,9
-	.half	.L392-.L153
+	.word	.L160
+	.byte	3,207,1,1,5,5,9
+	.half	.L417-.L160
 	.byte	1,5,11,7,9
-	.half	.L102-.L392
+	.half	.L102-.L417
 	.byte	3,3,1,5,5,9
 	.half	.L101-.L102
 	.byte	3,2,1,5,11,7,9
@@ -1630,731 +1730,748 @@ Stopped:	.type	object
 	.byte	3,3,1,5,43,9
 	.half	.L104-.L105
 	.byte	3,2,1,5,23,9
-	.half	.L257-.L104
+	.half	.L273-.L104
 	.byte	3,2,1,5,64,9
-	.half	.L292-.L257
+	.half	.L309-.L273
 	.byte	1,5,42,9
-	.half	.L108-.L292
+	.half	.L108-.L309
 	.byte	3,2,1,5,60,9
-	.half	.L393-.L108
+	.half	.L418-.L108
 	.byte	1,5,28,9
-	.half	.L293-.L393
+	.half	.L310-.L418
 	.byte	3,1,1,5,14,9
-	.half	.L394-.L293
+	.half	.L419-.L310
 	.byte	1,5,71,7,9
-	.half	.L395-.L394
+	.half	.L420-.L419
 	.byte	1,5,86,9
-	.half	.L396-.L395
+	.half	.L421-.L420
 	.byte	1,5,70,7,9
-	.half	.L109-.L396
+	.half	.L109-.L421
 	.byte	3,125,1,5,46,9
 	.half	.L107-.L109
 	.byte	1,5,64,9
-	.half	.L397-.L107
+	.half	.L422-.L107
 	.byte	1,5,1,7,9
-	.half	.L103-.L397
+	.half	.L103-.L422
 	.byte	3,8,1,7,9
-	.half	.L196-.L103
+	.half	.L210-.L103
 	.byte	0,1,1
-.L389:
+.L414:
 	.sdecl	'.debug_ranges',debug,cluster('Gpt_EnableWakeup')
 	.sect	'.debug_ranges'
-.L195:
-	.word	-1,.L153,0,.L196-.L153,0,0
+.L209:
+	.word	-1,.L160,0,.L210-.L160,0,0
 	.sdecl	'.debug_info',debug,cluster('Validate_Config')
 	.sect	'.debug_info'
-.L197:
+.L211:
 	.word	324
 	.half	3
-	.word	.L198
+	.word	.L212
 	.byte	4,1
 	.byte	'../MCAL/Gpt/Gpt.c',0
 	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
 	.byte	'C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\\TriCore Debug (TASKING)\\',0,12,1
-	.word	.L200,.L199
+	.word	.L214,.L213
 	.byte	2
-	.word	.L158
+	.word	.L167
 	.byte	3
 	.byte	'Validate_Config',0,1,38,16
-	.word	.L259
+	.word	.L275
 	.byte	1,1
-	.word	.L141,.L260,.L140
+	.word	.L148,.L276,.L147
 	.byte	4
 	.byte	'SelectedConfig',0,1,38,54
-	.word	.L224,.L261
+	.word	.L238,.L277
 	.byte	5
-	.word	.L141,.L260
+	.word	.L148,.L276
 	.byte	6
 	.byte	'Channel_cfg',0,1,41,34
-	.word	.L227,.L262
+	.word	.L241,.L278
 	.byte	5
-	.word	.L19,.L263
+	.word	.L19,.L279
 	.byte	6
 	.byte	'index',0,1,59,20
-	.word	.L230,.L264
+	.word	.L244,.L280
 	.byte	0,0,0,0
 	.sdecl	'.debug_abbrev',debug,cluster('Validate_Config')
 	.sect	'.debug_abbrev'
-.L198:
+.L212:
 	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
 	.byte	54,15,39,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
 	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
 	.sdecl	'.debug_line',debug,cluster('Validate_Config')
 	.sect	'.debug_line'
-.L199:
-	.word	.L399-.L398
-.L398:
+.L213:
+	.word	.L424-.L423
+.L423:
 	.half	3
-	.word	.L401-.L400
-.L400:
+	.word	.L426-.L425
+.L425:
 	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
 	.byte	'../MCAL/Gpt/Gpt.c',0,0,0,0,0
-.L401:
-	.byte	5,12,7,0,5,2
-	.word	.L141
-	.byte	3,43,1,5,56,7,9
-	.half	.L402-.L141
+.L426:
+	.byte	5,45,7,0,5,2
+	.word	.L148
+	.byte	3,40,1,5,12,9
+	.half	.L292-.L148
+	.byte	3,3,1,5,56,7,9
+	.half	.L427-.L292
 	.byte	1,5,75,9
-	.half	.L403-.L402
+	.half	.L428-.L427
 	.byte	1,5,96,7,9
-	.half	.L404-.L403
+	.half	.L429-.L428
 	.byte	1,5,115,9
-	.half	.L405-.L404
+	.half	.L430-.L429
 	.byte	1,5,153,1,7,9
-	.half	.L406-.L405
+	.half	.L431-.L430
 	.byte	1,5,173,1,9
-	.half	.L407-.L406
+	.half	.L432-.L431
 	.byte	1,5,24,7,9
-	.half	.L8-.L407
+	.half	.L8-.L432
 	.byte	3,2,1,5,17,9
-	.half	.L408-.L8
+	.half	.L433-.L8
 	.byte	1,5,27,9
-	.half	.L11-.L408
+	.half	.L11-.L433
 	.byte	3,3,1,5,18,9
-	.half	.L409-.L11
+	.half	.L434-.L11
 	.byte	3,2,1,9
-	.half	.L410-.L409
+	.half	.L435-.L434
 	.byte	3,1,1,9
-	.half	.L411-.L410
+	.half	.L436-.L435
 	.byte	3,1,1,9
-	.half	.L412-.L411
+	.half	.L437-.L436
 	.byte	3,1,1,9
-	.half	.L413-.L412
+	.half	.L438-.L437
 	.byte	3,1,1,5,36,9
-	.half	.L17-.L413
+	.half	.L17-.L438
 	.byte	1,5,29,9
 	.half	.L18-.L17
 	.byte	3,2,1,5,22,9
-	.half	.L414-.L18
+	.half	.L439-.L18
 	.byte	1,5,25,9
-	.half	.L19-.L414
+	.half	.L19-.L439
 	.byte	3,2,1,5,67,9
-	.half	.L276-.L19
+	.half	.L293-.L19
 	.byte	1,5,42,9
-	.half	.L22-.L276
+	.half	.L22-.L293
 	.byte	3,2,1,5,60,9
-	.half	.L415-.L22
+	.half	.L440-.L22
 	.byte	1,5,27,9
-	.half	.L277-.L415
+	.half	.L294-.L440
 	.byte	3,2,1,5,16,9
-	.half	.L416-.L277
+	.half	.L441-.L294
 	.byte	1,5,61,7,9
-	.half	.L417-.L416
+	.half	.L442-.L441
 	.byte	1,5,78,9
-	.half	.L418-.L417
+	.half	.L443-.L442
 	.byte	1,5,76,9
-	.half	.L419-.L418
+	.half	.L444-.L443
 	.byte	1,5,23,7,9
-	.half	.L23-.L419
+	.half	.L23-.L444
 	.byte	3,2,1,5,16,9
-	.half	.L420-.L23
+	.half	.L445-.L23
 	.byte	1,5,27,9
-	.half	.L24-.L420
+	.half	.L24-.L445
 	.byte	3,2,1,5,16,9
-	.half	.L421-.L24
+	.half	.L446-.L24
 	.byte	1,5,83,7,9
-	.half	.L422-.L421
+	.half	.L447-.L446
 	.byte	1,5,99,9
-	.half	.L423-.L422
+	.half	.L448-.L447
 	.byte	1,5,24,7,9
-	.half	.L424-.L423
+	.half	.L449-.L448
 	.byte	3,2,1,5,17,9
-	.half	.L425-.L424
+	.half	.L450-.L449
 	.byte	1,5,27,9
-	.half	.L26-.L425
+	.half	.L26-.L450
 	.byte	3,4,1,5,16,9
-	.half	.L426-.L26
+	.half	.L451-.L26
 	.byte	1,5,79,7,9
-	.half	.L427-.L426
+	.half	.L452-.L451
 	.byte	1,5,95,9
-	.half	.L428-.L427
+	.half	.L453-.L452
 	.byte	1,5,128,1,7,9
-	.half	.L429-.L428
+	.half	.L454-.L453
 	.byte	1,5,144,1,9
-	.half	.L430-.L429
+	.half	.L455-.L454
 	.byte	1,5,24,7,9
-	.half	.L431-.L430
+	.half	.L456-.L455
 	.byte	3,2,1,5,17,9
-	.half	.L432-.L431
+	.half	.L457-.L456
 	.byte	1,5,73,9
-	.half	.L29-.L432
+	.half	.L29-.L457
 	.byte	3,112,1,5,49,9
 	.half	.L21-.L29
 	.byte	1,5,67,9
-	.half	.L433-.L21
+	.half	.L458-.L21
 	.byte	1,5,12,7,9
-	.half	.L263-.L433
+	.half	.L279-.L458
 	.byte	3,20,1,5,5,9
-	.half	.L434-.L263
+	.half	.L459-.L279
 	.byte	1,5,1,9
-	.half	.L12-.L434
+	.half	.L12-.L459
 	.byte	3,1,1,7,9
-	.half	.L201-.L12
+	.half	.L215-.L12
 	.byte	0,1,1
-.L399:
+.L424:
 	.sdecl	'.debug_ranges',debug,cluster('Validate_Config')
 	.sect	'.debug_ranges'
-.L200:
-	.word	-1,.L141,0,.L201-.L141,0,0
+.L214:
+	.word	-1,.L148,0,.L215-.L148,0,0
 	.sdecl	'.debug_info',debug,cluster('Enable_Module')
 	.sect	'.debug_info'
-.L202:
+.L216:
 	.word	242
 	.half	3
-	.word	.L203
+	.word	.L217
 	.byte	4,1
 	.byte	'../MCAL/Gpt/Gpt.c',0
 	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
 	.byte	'C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\\TriCore Debug (TASKING)\\',0,12,1
-	.word	.L205,.L204
+	.word	.L219,.L218
 	.byte	2
-	.word	.L158
+	.word	.L167
 	.byte	3
 	.byte	'Enable_Module',0,1,19,16
-	.word	.L259
+	.word	.L275
 	.byte	1,1
-	.word	.L137,.L265,.L136
+	.word	.L144,.L281,.L143
 	.byte	4
-	.word	.L137,.L265
+	.word	.L144,.L281
 	.byte	0,0
 	.sdecl	'.debug_abbrev',debug,cluster('Enable_Module')
 	.sect	'.debug_abbrev'
-.L203:
+.L217:
 	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
 	.byte	54,15,39,12,17,1,18,1,64,6,0,0,4,11,0,17,1,18,1,0,0,0
 	.sdecl	'.debug_line',debug,cluster('Enable_Module')
 	.sect	'.debug_line'
-.L204:
-	.word	.L436-.L435
-.L435:
+.L218:
+	.word	.L461-.L460
+.L460:
 	.half	3
-	.word	.L438-.L437
-.L437:
+	.word	.L463-.L462
+.L462:
 	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
 	.byte	'../MCAL/Gpt/Gpt.c',0,0,0,0,0
-.L438:
+.L463:
 	.byte	5,4,7,0,5,2
-	.word	.L137
+	.word	.L144
 	.byte	3,20,1,5,7,9
-	.half	.L439-.L137
+	.half	.L464-.L144
 	.byte	1,5,8,9
-	.half	.L440-.L439
+	.half	.L465-.L464
 	.byte	3,1,1,5,4,9
-	.half	.L441-.L440
+	.half	.L466-.L465
 	.byte	1,5,15,7,9
-	.half	.L442-.L441
+	.half	.L467-.L466
 	.byte	3,1,1,5,8,9
-	.half	.L443-.L442
+	.half	.L468-.L467
 	.byte	1,5,10,9
-	.half	.L2-.L443
+	.half	.L2-.L468
 	.byte	3,1,1,5,3,9
-	.half	.L444-.L2
+	.half	.L469-.L2
 	.byte	1,5,1,9
-	.half	.L3-.L444
+	.half	.L3-.L469
 	.byte	3,1,1,7,9
-	.half	.L206-.L3
+	.half	.L220-.L3
 	.byte	0,1,1
-.L436:
+.L461:
 	.sdecl	'.debug_ranges',debug,cluster('Enable_Module')
 	.sect	'.debug_ranges'
-.L205:
-	.word	-1,.L137,0,.L206-.L137,0,0
+.L219:
+	.word	-1,.L144,0,.L220-.L144,0,0
 	.sdecl	'.debug_info',debug,cluster('Check_Status')
 	.sect	'.debug_info'
-.L207:
-	.word	258
-	.half	3
-	.word	.L208
-	.byte	4,1
-	.byte	'../MCAL/Gpt/Gpt.c',0
-	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
-	.byte	'C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\\TriCore Debug (TASKING)\\',0,12,1
-	.word	.L210,.L209
-	.byte	2
-	.word	.L158
-	.byte	3
-	.byte	'Check_Status',0,1,27,13,1,1
-	.word	.L139,.L266,.L138
-	.byte	4
-	.byte	'REGISTER',0,1,27,49
-	.word	.L267,.L268
-	.byte	5
-	.word	.L139,.L266
-	.byte	0,0
-	.sdecl	'.debug_abbrev',debug,cluster('Check_Status')
-	.sect	'.debug_abbrev'
-.L208:
-	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
-	.byte	39,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
-	.sdecl	'.debug_line',debug,cluster('Check_Status')
-	.sect	'.debug_line'
-.L209:
-	.word	.L446-.L445
-.L445:
-	.half	3
-	.word	.L448-.L447
-.L447:
-	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
-	.byte	'../MCAL/Gpt/Gpt.c',0,0,0,0,0
-.L448:
-	.byte	5,8,7,0,5,2
-	.word	.L139
-	.byte	3,28,1,5,5,9
-	.half	.L449-.L139
-	.byte	1,5,11,9
-	.half	.L6-.L449
-	.byte	3,1,1,5,9,9
-	.half	.L5-.L6
-	.byte	3,2,1,5,17,9
-	.half	.L450-.L5
-	.byte	1,5,8,9
-	.half	.L451-.L450
-	.byte	3,1,1,5,17,9
-	.half	.L452-.L451
-	.byte	1,5,16,9
-	.half	.L453-.L452
-	.byte	1,5,1,9
-	.half	.L7-.L453
-	.byte	3,2,1,7,9
-	.half	.L211-.L7
-	.byte	0,1,1
-.L446:
-	.sdecl	'.debug_ranges',debug,cluster('Check_Status')
-	.sect	'.debug_ranges'
-.L210:
-	.word	-1,.L139,0,.L211-.L139,0,0
-	.sdecl	'.debug_info',debug,cluster('Gpt_GetTimeElapsed')
-	.sect	'.debug_info'
-.L212:
-	.word	366
-	.half	3
-	.word	.L213
-	.byte	4,1
-	.byte	'../MCAL/Gpt/Gpt.c',0
-	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
-	.byte	'C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\\TriCore Debug (TASKING)\\',0,12,1
-	.word	.L215,.L214
-	.byte	2
-	.word	.L158
-	.byte	3
-	.byte	'Gpt_GetTimeElapsed',0,1,169,2,15
-	.word	.L233
-	.byte	1,1,1
-	.word	.L157,.L269,.L156
-	.byte	4
-	.byte	'Channel',0,1,169,2,50
-	.word	.L233,.L270
-	.byte	5
-	.word	.L157,.L269
-	.byte	5
-	.word	.L129,.L269
-	.byte	6
-	.byte	'SelectedConfig',0,1,182,2,30
-	.word	.L224,.L271
-	.byte	6
-	.byte	'Channel_Config',0,1,183,2,37
-	.word	.L227,.L272
-	.byte	5
-	.word	.L273,.L274
-	.byte	6
-	.byte	'index',0,1,184,2,19
-	.word	.L230,.L275
-	.byte	0,0,0,0,0
-	.sdecl	'.debug_abbrev',debug,cluster('Gpt_GetTimeElapsed')
-	.sect	'.debug_abbrev'
-.L213:
-	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
-	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
-	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
-	.sdecl	'.debug_line',debug,cluster('Gpt_GetTimeElapsed')
-	.sect	'.debug_line'
-.L214:
-	.word	.L455-.L454
-.L454:
-	.half	3
-	.word	.L457-.L456
-.L456:
-	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
-	.byte	'../MCAL/Gpt/Gpt.c',0,0,0,0,0
-.L457:
-	.byte	5,13,7,0,5,2
-	.word	.L157
-	.byte	3,170,2,1,5,9,9
-	.half	.L458-.L157
-	.byte	1,5,20,7,9
-	.half	.L127-.L458
-	.byte	3,3,1,5,13,9
-	.half	.L459-.L127
-	.byte	1,5,9,9
-	.half	.L126-.L459
-	.byte	3,2,1,5,20,7,9
-	.half	.L130-.L126
-	.byte	3,3,1,5,13,9
-	.half	.L460-.L130
-	.byte	1,5,46,9
-	.half	.L129-.L460
-	.byte	3,3,1,5,24,9
-	.half	.L273-.L129
-	.byte	3,2,1,5,65,9
-	.half	.L300-.L273
-	.byte	1,5,43,9
-	.half	.L133-.L300
-	.byte	3,2,1,5,61,9
-	.half	.L461-.L133
-	.byte	1,5,29,9
-	.half	.L301-.L461
-	.byte	3,1,1,5,12,9
-	.half	.L462-.L301
-	.byte	1,5,71,7,9
-	.half	.L134-.L462
-	.byte	3,125,1,5,47,9
-	.half	.L132-.L134
-	.byte	1,5,65,9
-	.half	.L463-.L132
-	.byte	1,5,15,7,9
-	.half	.L274-.L463
-	.byte	3,8,1,5,8,9
-	.half	.L464-.L274
-	.byte	1,5,1,9
-	.half	.L128-.L464
-	.byte	3,1,1,7,9
-	.half	.L216-.L128
-	.byte	0,1,1
-.L455:
-	.sdecl	'.debug_ranges',debug,cluster('Gpt_GetTimeElapsed')
-	.sect	'.debug_ranges'
-.L215:
-	.word	-1,.L157,0,.L216-.L157,0,0
-	.sdecl	'.debug_info',debug,cluster('Gpt_Init_Status')
-	.sect	'.debug_info'
-.L217:
-	.word	218
-	.half	3
-	.word	.L218
-	.byte	4,1
-	.byte	'../MCAL/Gpt/Gpt.c',0
-	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
-	.byte	'C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\\TriCore Debug (TASKING)\\',0,12,1,2
-	.word	.L158
-	.byte	3
-	.byte	'Gpt_Init_Status',0,3,12,16
-	.word	.L259
-	.byte	5,3
-	.word	Gpt_Init_Status
-	.byte	0
-	.sdecl	'.debug_abbrev',debug,cluster('Gpt_Init_Status')
-	.sect	'.debug_abbrev'
-.L218:
-	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,2,9,0,0,0
-	.sdecl	'.debug_info',debug,cluster('Running')
-	.sect	'.debug_info'
-.L219:
-	.word	210
-	.half	3
-	.word	.L220
-	.byte	4,1
-	.byte	'../MCAL/Gpt/Gpt.c',0
-	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
-	.byte	'C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\\TriCore Debug (TASKING)\\',0,12,1,2
-	.word	.L158
-	.byte	3
-	.byte	'Running',0,3,13,16
-	.word	.L259
-	.byte	5,3
-	.word	Running
-	.byte	0
-	.sdecl	'.debug_abbrev',debug,cluster('Running')
-	.sect	'.debug_abbrev'
-.L220:
-	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,2,9,0,0,0
-	.sdecl	'.debug_info',debug,cluster('Stopped')
-	.sect	'.debug_info'
 .L221:
-	.word	210
+	.word	258
 	.half	3
 	.word	.L222
 	.byte	4,1
 	.byte	'../MCAL/Gpt/Gpt.c',0
 	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\\TriCore Debug (TASKING)\\',0,12,1
+	.word	.L224,.L223
+	.byte	2
+	.word	.L167
+	.byte	3
+	.byte	'Check_Status',0,1,27,13,1,1
+	.word	.L146,.L282,.L145
+	.byte	4
+	.byte	'REGISTER',0,1,27,49
+	.word	.L283,.L284
+	.byte	5
+	.word	.L146,.L282
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('Check_Status')
+	.sect	'.debug_abbrev'
+.L222:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('Check_Status')
+	.sect	'.debug_line'
+.L223:
+	.word	.L471-.L470
+.L470:
+	.half	3
+	.word	.L473-.L472
+.L472:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../MCAL/Gpt/Gpt.c',0,0,0,0,0
+.L473:
+	.byte	5,8,7,0,5,2
+	.word	.L146
+	.byte	3,28,1,5,5,9
+	.half	.L474-.L146
+	.byte	1,5,11,9
+	.half	.L6-.L474
+	.byte	3,1,1,5,9,9
+	.half	.L5-.L6
+	.byte	3,2,1,5,17,9
+	.half	.L475-.L5
+	.byte	1,5,8,9
+	.half	.L476-.L475
+	.byte	3,1,1,5,17,9
+	.half	.L477-.L476
+	.byte	1,5,16,9
+	.half	.L478-.L477
+	.byte	1,5,1,9
+	.half	.L7-.L478
+	.byte	3,2,1,7,9
+	.half	.L225-.L7
+	.byte	0,1,1
+.L471:
+	.sdecl	'.debug_ranges',debug,cluster('Check_Status')
+	.sect	'.debug_ranges'
+.L224:
+	.word	-1,.L146,0,.L225-.L146,0,0
+	.sdecl	'.debug_info',debug,cluster('Gpt_GetTimeElapsed')
+	.sect	'.debug_info'
+.L226:
+	.word	366
+	.half	3
+	.word	.L227
+	.byte	4,1
+	.byte	'../MCAL/Gpt/Gpt.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\\TriCore Debug (TASKING)\\',0,12,1
+	.word	.L229,.L228
+	.byte	2
+	.word	.L167
+	.byte	3
+	.byte	'Gpt_GetTimeElapsed',0,1,153,2,15
+	.word	.L246
+	.byte	1,1,1
+	.word	.L164,.L285,.L163
+	.byte	4
+	.byte	'Channel',0,1,153,2,50
+	.word	.L246,.L286
+	.byte	5
+	.word	.L164,.L285
+	.byte	5
+	.word	.L129,.L285
+	.byte	6
+	.byte	'SelectedConfig',0,1,166,2,30
+	.word	.L238,.L287
+	.byte	6
+	.byte	'Channel_Config',0,1,167,2,37
+	.word	.L241,.L288
+	.byte	5
+	.word	.L289,.L290
+	.byte	6
+	.byte	'index',0,1,168,2,19
+	.word	.L244,.L291
+	.byte	0,0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('Gpt_GetTimeElapsed')
+	.sect	'.debug_abbrev'
+.L227:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('Gpt_GetTimeElapsed')
+	.sect	'.debug_line'
+.L228:
+	.word	.L480-.L479
+.L479:
+	.half	3
+	.word	.L482-.L481
+.L481:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'../MCAL/Gpt/Gpt.c',0,0,0,0,0
+.L482:
+	.byte	5,13,7,0,5,2
+	.word	.L164
+	.byte	3,154,2,1,5,9,9
+	.half	.L483-.L164
+	.byte	1,5,20,7,9
+	.half	.L127-.L483
+	.byte	3,3,1,5,13,9
+	.half	.L484-.L127
+	.byte	1,5,9,9
+	.half	.L126-.L484
+	.byte	3,2,1,5,20,7,9
+	.half	.L130-.L126
+	.byte	3,3,1,5,13,9
+	.half	.L485-.L130
+	.byte	1,5,46,9
+	.half	.L129-.L485
+	.byte	3,3,1,5,24,9
+	.half	.L289-.L129
+	.byte	3,2,1,5,65,9
+	.half	.L317-.L289
+	.byte	1,5,43,9
+	.half	.L133-.L317
+	.byte	3,2,1,5,61,9
+	.half	.L486-.L133
+	.byte	1,5,29,9
+	.half	.L318-.L486
+	.byte	3,1,1,5,12,9
+	.half	.L487-.L318
+	.byte	1,5,71,7,9
+	.half	.L134-.L487
+	.byte	3,125,1,5,47,9
+	.half	.L132-.L134
+	.byte	1,5,65,9
+	.half	.L488-.L132
+	.byte	1,5,15,7,9
+	.half	.L290-.L488
+	.byte	3,8,1,5,8,9
+	.half	.L489-.L290
+	.byte	1,5,1,9
+	.half	.L128-.L489
+	.byte	3,1,1,7,9
+	.half	.L230-.L128
+	.byte	0,1,1
+.L480:
+	.sdecl	'.debug_ranges',debug,cluster('Gpt_GetTimeElapsed')
+	.sect	'.debug_ranges'
+.L229:
+	.word	-1,.L164,0,.L230-.L164,0,0
+	.sdecl	'.debug_info',debug,cluster('Gpt_Init_Status')
+	.sect	'.debug_info'
+.L231:
+	.word	218
+	.half	3
+	.word	.L232
+	.byte	4,1
+	.byte	'../MCAL/Gpt/Gpt.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
 	.byte	'C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\\TriCore Debug (TASKING)\\',0,12,1,2
-	.word	.L158
+	.word	.L167
+	.byte	3
+	.byte	'Gpt_Init_Status',0,3,12,16
+	.word	.L275
+	.byte	5,3
+	.word	Gpt_Init_Status
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('Gpt_Init_Status')
+	.sect	'.debug_abbrev'
+.L232:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,2,9,0,0,0
+	.sdecl	'.debug_info',debug,cluster('Running')
+	.sect	'.debug_info'
+.L233:
+	.word	210
+	.half	3
+	.word	.L234
+	.byte	4,1
+	.byte	'../MCAL/Gpt/Gpt.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\\TriCore Debug (TASKING)\\',0,12,1,2
+	.word	.L167
+	.byte	3
+	.byte	'Running',0,3,13,16
+	.word	.L275
+	.byte	5,3
+	.word	Running
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('Running')
+	.sect	'.debug_abbrev'
+.L234:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,2,9,0,0,0
+	.sdecl	'.debug_info',debug,cluster('Stopped')
+	.sect	'.debug_info'
+.L235:
+	.word	210
+	.half	3
+	.word	.L236
+	.byte	4,1
+	.byte	'../MCAL/Gpt/Gpt.c',0
+	.byte	'TASKING VX-toolset for AURIX Development Studio (non-commercial): C compiler',0
+	.byte	'C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\\TriCore Debug (TASKING)\\',0,12,1,2
+	.word	.L167
 	.byte	3
 	.byte	'Stopped',0,3,14,16
-	.word	.L259
+	.word	.L275
 	.byte	5,3
 	.word	Stopped
 	.byte	0
 	.sdecl	'.debug_abbrev',debug,cluster('Stopped')
 	.sect	'.debug_abbrev'
-.L222:
+.L236:
 	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,2,9,0,0,0
 	.sdecl	'.debug_loc',debug,cluster('Check_Status')
 	.sect	'.debug_loc'
-.L138:
-	.word	-1,.L139,0,.L266-.L139
+.L145:
+	.word	-1,.L146,0,.L282-.L146
 	.half	2
 	.byte	138,0
 	.word	0,0
-.L268:
-	.word	-1,.L139,0,.L266-.L139
+.L284:
+	.word	-1,.L146,0,.L282-.L146
 	.half	1
 	.byte	100
 	.word	0,0
 	.sdecl	'.debug_loc',debug,cluster('Enable_Module')
 	.sect	'.debug_loc'
-.L136:
-	.word	-1,.L137,0,.L265-.L137
+.L143:
+	.word	-1,.L144,0,.L281-.L144
 	.half	2
 	.byte	138,0
 	.word	0,0
 	.sdecl	'.debug_loc',debug,cluster('Gpt_DisableNotification')
 	.sect	'.debug_loc'
-.L245:
-	.word	-1,.L151,0,.L244-.L151
+.L261:
+	.word	-1,.L158,0,.L260-.L158
 	.half	1
 	.byte	84
 	.word	0,0
-.L150:
-	.word	-1,.L151,0,.L244-.L151
+.L157:
+	.word	-1,.L158,0,.L260-.L158
 	.half	2
 	.byte	138,0
 	.word	0,0
 	.sdecl	'.debug_loc',debug,cluster('Gpt_EnableNotification')
 	.sect	'.debug_loc'
-.L239:
-	.word	-1,.L149,0,.L238-.L149
+.L255:
+	.word	-1,.L156,0,.L254-.L156
 	.half	1
 	.byte	84
 	.word	0,0
-.L241:
+.L257:
 	.word	0,0
-.L148:
-	.word	-1,.L149,0,.L238-.L149
+.L155:
+	.word	-1,.L156,0,.L254-.L156
 	.half	2
 	.byte	138,0
 	.word	0,0
-.L240:
-	.word	-1,.L149,.L289-.L149,.L89-.L149
+.L256:
+	.word	-1,.L156,.L306-.L156,.L89-.L156
 	.half	1
 	.byte	111
 	.word	0,0
-.L243:
-	.word	-1,.L149,.L290-.L149,.L89-.L149
+.L259:
+	.word	-1,.L156,.L307-.L156,.L89-.L156
 	.half	5
 	.byte	144,32,157,32,0
 	.word	0,0
 	.sdecl	'.debug_loc',debug,cluster('Gpt_EnableWakeup')
 	.sect	'.debug_loc'
-.L254:
-	.word	-1,.L153,0,.L253-.L153
+.L270:
+	.word	-1,.L160,0,.L269-.L160
 	.half	1
 	.byte	84
 	.word	0,0
-.L256:
-	.word	-1,.L153,.L293-.L153,.L107-.L153
-	.half	1
-	.byte	98
-	.word	0,0
-.L152:
-	.word	-1,.L153,0,.L253-.L153
-	.half	2
-	.byte	138,0
-	.word	0,0
-.L255:
-	.word	-1,.L153,.L291-.L153,.L103-.L153
+.L272:
+	.word	-1,.L160,.L310-.L160,.L107-.L160
 	.half	1
 	.byte	111
 	.word	0,0
-.L258:
-	.word	-1,.L153,.L292-.L153,.L103-.L153
+.L159:
+	.word	-1,.L160,0,.L269-.L160
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L271:
+	.word	-1,.L160,.L308-.L160,.L103-.L160
+	.half	1
+	.byte	98
+	.word	0,0
+.L274:
+	.word	-1,.L160,.L309-.L160,.L103-.L160
 	.half	5
 	.byte	144,32,157,32,0
 	.word	0,0
 	.sdecl	'.debug_loc',debug,cluster('Gpt_GetTimeElapsed')
 	.sect	'.debug_loc'
-.L270:
-	.word	-1,.L157,0,.L269-.L157
+.L286:
+	.word	-1,.L164,0,.L285-.L164
 	.half	1
 	.byte	84
 	.word	0,0
-.L272:
-	.word	-1,.L157,.L301-.L157,.L132-.L157
+.L288:
+	.word	-1,.L164,.L318-.L164,.L132-.L164
 	.half	1
 	.byte	111
 	.word	0,0
-.L156:
-	.word	-1,.L157,0,.L269-.L157
+.L163:
+	.word	-1,.L164,0,.L285-.L164
 	.half	2
 	.byte	138,0
 	.word	0,0
-.L271:
-	.word	-1,.L157,.L299-.L157,.L128-.L157
+.L287:
+	.word	-1,.L164,.L316-.L164,.L128-.L164
 	.half	1
 	.byte	98
 	.word	0,0
-.L275:
-	.word	-1,.L157,.L300-.L157,.L128-.L157
+.L291:
+	.word	-1,.L164,.L317-.L164,.L128-.L164
 	.half	5
 	.byte	144,32,157,32,0
 	.word	0,0
-	.sdecl	'.debug_loc',debug,cluster('Gpt_Init')
+	.sdecl	'.debug_loc',debug,cluster('Gpt_GetTimeRemaining')
 	.sect	'.debug_loc'
-.L228:
-	.word	-1,.L143,.L282-.L143,.L283-.L143
+.L248:
+	.word	-1,.L166,0,.L247-.L166
 	.half	1
-	.byte	100
+	.byte	84
 	.word	0,0
-.L225:
-	.word	-1,.L143,0,.L278-.L143
-	.half	1
-	.byte	100
-	.word	.L279-.L143,.L280-.L143
-	.half	1
-	.byte	111
-	.word	0,0
-.L142:
-	.word	-1,.L143,0,.L223-.L143
+.L165:
+	.word	-1,.L166,0,.L247-.L166
 	.half	2
 	.byte	138,0
 	.word	0,0
-.L226:
+	.sdecl	'.debug_loc',debug,cluster('Gpt_Init')
+	.sect	'.debug_loc'
+.L242:
+	.word	-1,.L150,.L299-.L150,.L300-.L150
+	.half	1
+	.byte	100
 	.word	0,0
-.L231:
-	.word	-1,.L143,.L281-.L143,.L36-.L143
+.L239:
+	.word	-1,.L150,0,.L295-.L150
+	.half	1
+	.byte	100
+	.word	.L296-.L150,.L297-.L150
+	.half	1
+	.byte	111
+	.word	0,0
+.L149:
+	.word	-1,.L150,0,.L237-.L150
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L240:
+	.word	0,0
+.L245:
+	.word	-1,.L150,.L298-.L150,.L36-.L150
 	.half	1
 	.byte	88
 	.word	0,0
 	.sdecl	'.debug_loc',debug,cluster('Gpt_SetMode')
 	.sect	'.debug_loc'
-.L250:
-	.word	-1,.L155,.L297-.L155,.L298-.L155
+.L266:
+	.word	-1,.L162,.L314-.L162,.L315-.L162
 	.half	1
 	.byte	111
-	.word	.L121-.L155,.L120-.L155
+	.word	.L121-.L162,.L120-.L162
 	.half	1
 	.byte	111
 	.word	0,0
-.L154:
-	.word	-1,.L155,0,.L246-.L155
+.L161:
+	.word	-1,.L162,0,.L262-.L162
 	.half	2
 	.byte	138,0
 	.word	0,0
-.L248:
-	.word	-1,.L155,0,.L118-.L155
+.L264:
+	.word	-1,.L162,0,.L118-.L162
 	.half	1
 	.byte	84
-	.word	.L294-.L155,.L246-.L155
+	.word	.L311-.L162,.L262-.L162
 	.half	1
 	.byte	88
 	.word	0,0
-.L249:
-	.word	-1,.L155,.L295-.L155,.L113-.L155
+.L265:
+	.word	-1,.L162,.L312-.L162,.L113-.L162
 	.half	1
 	.byte	108
 	.word	0,0
-.L252:
-	.word	-1,.L155,.L296-.L155,.L113-.L155
+.L268:
+	.word	-1,.L162,.L313-.L162,.L113-.L162
 	.half	1
 	.byte	89
 	.word	0,0
 	.sdecl	'.debug_loc',debug,cluster('Gpt_StartTimer')
 	.sect	'.debug_loc'
-.L234:
-	.word	-1,.L145,0,.L284-.L145
+.L250:
+	.word	-1,.L152,0,.L301-.L152
 	.half	1
 	.byte	84
-	.word	.L55-.L145,.L285-.L145
+	.word	.L55-.L152,.L302-.L152
 	.half	1
 	.byte	84
-	.word	.L56-.L145,.L286-.L145
+	.word	.L56-.L152,.L303-.L152
 	.half	1
 	.byte	84
-	.word	.L57-.L145,.L287-.L145
+	.word	.L57-.L152,.L304-.L152
 	.half	1
 	.byte	84
-	.word	.L58-.L145,.L288-.L145
+	.word	.L58-.L152,.L305-.L152
 	.half	1
 	.byte	84
 	.word	0,0
-.L144:
-	.word	-1,.L145,0,.L232-.L145
+.L151:
+	.word	-1,.L152,0,.L249-.L152
 	.half	2
 	.byte	138,0
 	.word	0,0
-.L235:
-	.word	-1,.L145,0,.L284-.L145
+.L251:
+	.word	-1,.L152,0,.L301-.L152
 	.half	1
 	.byte	85
-	.word	.L55-.L145,.L285-.L145
+	.word	.L55-.L152,.L302-.L152
 	.half	1
 	.byte	85
-	.word	.L56-.L145,.L286-.L145
+	.word	.L56-.L152,.L303-.L152
 	.half	1
 	.byte	85
-	.word	.L57-.L145,.L287-.L145
+	.word	.L57-.L152,.L304-.L152
 	.half	1
 	.byte	85
-	.word	.L58-.L145,.L288-.L145
+	.word	.L58-.L152,.L305-.L152
 	.half	1
 	.byte	85
 	.word	0,0
 	.sdecl	'.debug_loc',debug,cluster('Gpt_StopTimer')
 	.sect	'.debug_loc'
-.L237:
-	.word	-1,.L147,0,.L236-.L147
+.L253:
+	.word	-1,.L154,0,.L252-.L154
 	.half	1
 	.byte	84
 	.word	0,0
-.L146:
-	.word	-1,.L147,0,.L236-.L147
+.L153:
+	.word	-1,.L154,0,.L252-.L154
 	.half	2
 	.byte	138,0
 	.word	0,0
 	.sdecl	'.debug_loc',debug,cluster('Validate_Config')
 	.sect	'.debug_loc'
-.L262:
-	.word	-1,.L141,.L277-.L141,.L21-.L141
+.L278:
+	.word	-1,.L148,.L292-.L148,.L22-.L148
+	.half	1
+	.byte	111
+	.word	.L294-.L148,.L21-.L148
 	.half	1
 	.byte	111
 	.word	0,0
-.L261:
-	.word	-1,.L141,0,.L260-.L141
+.L277:
+	.word	-1,.L148,0,.L276-.L148
 	.half	1
 	.byte	100
 	.word	0,0
-.L140:
-	.word	-1,.L141,0,.L260-.L141
+.L147:
+	.word	-1,.L148,0,.L276-.L148
 	.half	2
 	.byte	138,0
 	.word	0,0
-.L264:
-	.word	-1,.L141,.L276-.L141,.L12-.L141
+.L280:
+	.word	-1,.L148,.L293-.L148,.L12-.L148
 	.half	5
 	.byte	144,32,157,32,0
 	.word	0,0
 	.sdecl	'.debug_frame',debug
 	.sect	'.debug_frame'
-.L465:
+.L490:
 	.word	48
 	.word	-1
 	.byte	3,0,2,1,27,12,26,0,8,26,8,27,8,30,8,29,8,28,8,16,8,17,8,24,8,25,8,31,8,32,8,33,8,34,8,35,8,36,8,37,8,38
@@ -2362,53 +2479,58 @@ Stopped:	.type	object
 	.sdecl	'.debug_frame',debug,cluster('Enable_Module')
 	.sect	'.debug_frame'
 	.word	24
-	.word	.L465,.L137,.L265-.L137
+	.word	.L490,.L144,.L281-.L144
 	.byte	8,18,8,19,8,20,8,21,8,22,8,23
 	.sdecl	'.debug_frame',debug,cluster('Check_Status')
 	.sect	'.debug_frame'
 	.word	24
-	.word	.L465,.L139,.L266-.L139
+	.word	.L490,.L146,.L282-.L146
 	.byte	8,18,8,19,8,21,8,22,8,23,0,0
 	.sdecl	'.debug_frame',debug,cluster('Validate_Config')
 	.sect	'.debug_frame'
 	.word	24
-	.word	.L465,.L141,.L260-.L141
+	.word	.L490,.L148,.L276-.L148
 	.byte	8,18,8,19,8,21,8,22,8,23,0,0
 	.sdecl	'.debug_frame',debug,cluster('Gpt_Init')
 	.sect	'.debug_frame'
 	.word	12
-	.word	.L465,.L143,.L223-.L143
+	.word	.L490,.L150,.L237-.L150
 	.sdecl	'.debug_frame',debug,cluster('Gpt_StartTimer')
 	.sect	'.debug_frame'
 	.word	12
-	.word	.L465,.L145,.L232-.L145
+	.word	.L490,.L152,.L249-.L152
 	.sdecl	'.debug_frame',debug,cluster('Gpt_StopTimer')
 	.sect	'.debug_frame'
 	.word	24
-	.word	.L465,.L147,.L236-.L147
+	.word	.L490,.L154,.L252-.L154
 	.byte	8,18,8,19,8,20,8,21,8,22,8,23
 	.sdecl	'.debug_frame',debug,cluster('Gpt_EnableNotification')
 	.sect	'.debug_frame'
 	.word	24
-	.word	.L465,.L149,.L238-.L149
+	.word	.L490,.L156,.L254-.L156
 	.byte	8,18,8,19,8,20,8,21,8,22,8,23
 	.sdecl	'.debug_frame',debug,cluster('Gpt_DisableNotification')
 	.sect	'.debug_frame'
 	.word	24
-	.word	.L465,.L151,.L244-.L151
+	.word	.L490,.L158,.L260-.L158
 	.byte	8,18,8,19,8,20,8,21,8,22,8,23
 	.sdecl	'.debug_frame',debug,cluster('Gpt_EnableWakeup')
 	.sect	'.debug_frame'
 	.word	24
-	.word	.L465,.L153,.L253-.L153
+	.word	.L490,.L160,.L269-.L160
 	.byte	8,19,8,20,8,21,8,22,8,23,0,0
 	.sdecl	'.debug_frame',debug,cluster('Gpt_SetMode')
 	.sect	'.debug_frame'
 	.word	12
-	.word	.L465,.L155,.L246-.L155
+	.word	.L490,.L162,.L262-.L162
 	.sdecl	'.debug_frame',debug,cluster('Gpt_GetTimeElapsed')
 	.sect	'.debug_frame'
 	.word	24
-	.word	.L465,.L157,.L269-.L157
+	.word	.L490,.L164,.L285-.L164
 	.byte	8,19,8,20,8,21,8,22,8,23,0,0
+	.sdecl	'.debug_frame',debug,cluster('Gpt_GetTimeRemaining')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L490,.L166,.L247-.L166
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
 	; Module end

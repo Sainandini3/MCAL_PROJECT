@@ -4,15 +4,15 @@
 static const Gpt_ChannelConfigType Gpt_ChannelConfig[] =
 {
     {
-        .GptChannelId = GPT_CHANNEL_0,
-        .HwChannel = GPT_HW_GPT12_T3,
+
+        .GptChannelID = GPT_HW_GPT12_T3,
         .GptChannelMode = GPT_CH_MODE_CONTINUOUS,
         .TickValueMax = 65535U,
         .TickFrequency = 1000000U,
         .InputSelection = GPT_T3_INPUT_NONE,
         .OutputSelection = GPT_T3_OUTPUT_NONE,
         .EnableWakeup = FALSE,
-        .GptNotification = NULL_PTR,
+        .GptNotification = NULL_PTR
     }
 };
 

@@ -7,7 +7,7 @@
 
 typedef struct
 {
-    Gpt_HwChannelType HwChannel;
+    GptChannelId GptChannelID;
     volatile uint32 *ControlRegPtr;
     volatile uint32 *CounterRegPtr;
 

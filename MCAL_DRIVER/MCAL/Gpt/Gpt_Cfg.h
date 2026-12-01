@@ -1,4 +1,4 @@
-#ifndef GPT_CGH_H
+#ifndef GPT_CFG_H
 #define GPT_CFG_H
 
 #include <MCAL/Gpt/Gpt.h>

@@ -66,4 +66,4 @@ Ocu_ReturnType Ocu_SetRelativeThreshold(Ocu_ChannelType ChannelNumber, Ocu_Value
 void Ocu_DisableNotification(Ocu_ChannelType ChannelNumber);
 void Ocu_EnableNotification(Ocu_ChannelType ChannelNumber);
 void Ocu_GetVersionInfo(Std_VersionInfoType* versioninfo);
-void Ocu_Notification_<Channel>(void);
+void Ocu_Notification(void);

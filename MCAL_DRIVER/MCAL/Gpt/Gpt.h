@@ -9,7 +9,7 @@
 #define GPT_E_UNINIT              0x0A
 #define GPT_E_ALREADY_INITIALIZED 0x0D
 #define GPT_E_INIT_FAILED         0x0E
-#define GPT_E_PARAM_CHANNEL       0x014
+#define GPT_E_PARAM_CHANNEL       0x14
 #define GPT_E_PARAM_VALUE         0x15
 #define GPT_E_PARAM_POINTER       0x16
 #define GPT_E_PARAM_PREDEF_TIMER  0x17
@@ -70,12 +70,10 @@ typedef enum
     GPT_HW_GPT12_T4,
     GPT_HW_GPT12_T5,
     GPT_HW_GPT12_T6
-}Gpt_HwChannelType;
+}GptChannelId;
 
-typedef uint64 GptChannelTickValueMax;
+typedef uint16 GptChannelTickValueMax;
 #define GptEnableWakeup  boolean
-typedef uint32 GptChannelId;
-
 typedef enum
 {
     GPT_T3_INPUT_NONE = 0U,
@@ -90,14 +88,10 @@ typedef enum
     GPT_T3_OUTPUT_P21_6
 } Gpt_T3OutputType;
 
-//GptChannelClkSrcRef SrcRef;
-//GptChannelEcucPartitionRef Ecupartition;
-//GptClockReferencePoint RefPoint;
-// GptChannelTickFrequency Tick_Frequency;
+
 typedef struct
 {
-  GptChannelId GptChannelId;
-  Gpt_HwChannelType HwChannel;
+  GptChannelId GptChannelID;
   GptChannelMode GptChannelMode;
   uint32 TickValueMax;
   uint32 TickFrequency;
@@ -112,7 +106,7 @@ typedef struct
 {
     boolean Initialized;
     boolean Running;
-    //boolean NotificationEnabled;
+    boolean NotificationEnabled;
     Gpt_ValueType InitialValue;
     Gpt_ValueType MaximumValue;
     const Gpt_ChannelConfigType *ConfigPtr;
@@ -163,7 +157,6 @@ void Gpt_EnableWakeup(Gpt_ChannelType Channel);
 void Gpt_CheckWakeup(EcuM_WakeupSourceType WakeupSource);
 Std_ReturnType Gpt_GetPredefTimerValue(Gpt_PredefTimerType PredefTimer, uint32* TimerValuePtr);
 void Gpt_Notification_Ch0(void);
-
 
 
 #endif

@@ -132,7 +132,5 @@ Cpu0_Main.o :	"C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\MCAL\Gpt\
 "C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\MCAL\Gpt\Gpt_Cfg.h" :
 Cpu0_Main.o :	"C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\MCAL\Gpt\Gpt.h"
 "C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\MCAL\Gpt\Gpt.h" :
-Cpu0_Main.o :	"C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\MCAL\Gpt\Gpt_Cfg.h"
-"C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\MCAL\Gpt\Gpt_Cfg.h" :
 Cpu0_Main.o :	"C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\Includes\Std_Types.h"
 "C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\Includes\Std_Types.h" :
