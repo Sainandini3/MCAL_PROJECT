@@ -18,3 +18,5 @@ Gpt.o :	"C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\MCAL\Gpt\Gpt_Hw
 "C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\MCAL\Gpt\Gpt_Hw.h" :
 Gpt.o :	"C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\MCAL\Gpt\IfxGpt12_reg.h"
 "C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\MCAL\Gpt\IfxGpt12_reg.h" :
+Gpt.o :	"C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\MCAL\Dio\Dio.h"
+"C:\\Users\\Admin\\AURIX-v1.10.36-workspace\\MCAL_DRIVER\MCAL\Dio\Dio.h" :

@@ -5,6 +5,7 @@
 #include <MCAL/Gpt/Gpt.h>
 //#include <MCAL/Gpt/Gpt_Reg.h>
 
+
 typedef struct
 {
     GptChannelId GptChannelID;

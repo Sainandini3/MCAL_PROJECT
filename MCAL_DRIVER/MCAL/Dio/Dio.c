@@ -236,11 +236,8 @@ void Dio_GetVersionInfo(Std_VersionInfoType *versioninfo)
     }
     versioninfo->vendorID = (uint16)DIO_VENDOR_ID;
     versioninfo->moduleID = (uint16)DIO_MODULE_ID;
-    versioninfo->sw_major_version =
-        (uint8)DIO_SW_MAJOR_VERSION;
-    versioninfo->sw_minor_version =
-        (uint8)DIO_SW_MINOR_VERSION;
-    versioninfo->sw_patch_version =
-        (uint8)DIO_SW_PATCH_VERSION;
+    versioninfo->sw_major_version = (uint8)DIO_SW_MAJOR_VERSION;
+    versioninfo->sw_minor_version = (uint8)DIO_SW_MINOR_VERSION;
+    versioninfo->sw_patch_version =(uint8)DIO_SW_PATCH_VERSION;
 }
 #endif

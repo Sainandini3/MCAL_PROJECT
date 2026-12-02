@@ -43,6 +43,11 @@
 #define  GPT_PREDEF_TIMER_1US_32BIT 0x02U
 #define  GPT_PREDEF_TIMER_100US_32BIT 0x03U
 
+#define GPT_INSTANCE_ID      0U
+#define GPT_VENDOR_ID        (17U)
+#define GPT_MODULE_ID        (120U)
+
+
 #define ENABLE_MODULE 0
 #define DISABLE_MODULE 1
 
@@ -54,7 +59,11 @@
 #define DISS 1U
 #define EDIS 3U
 
-#define T2R  6U  //RUN BIT
+#define UPCOUNT   0U
+#define DOWNCOUNT 1U
+
+#define T_R  6U  //RUN BIT
+#define T_UD 7U // UP/DOWN COUNT
 
 typedef enum
 {
@@ -81,6 +90,19 @@ typedef enum
     GPT_T3_INPUT_B
 } Gpt_T3InputType;
 
+
+typedef enum
+{
+    Timer_Mode,
+    Counter_Mode,
+    Gated_Timer_AH,
+    Gated_Timer_AL,
+    Reload_Mode,
+    Capture_Mode,
+    Incremental_Interface_RD,
+    Incremental_Interface_ED
+}Operating_Mode;
+
 typedef enum
 {
     GPT_T3_OUTPUT_NONE = 0U,
@@ -101,6 +123,15 @@ typedef struct
   void (*GptNotification) (void);
 
 }Gpt_ChannelConfigType;
+
+
+typedef enum
+{
+    GPT_CHANNEL_INITIALIZED,
+    GPT_CHANNEL_RUNNING,
+    GPT_CHANNEL_STOPPED
+} Gpt_ChannelStateType;
+
 
 typedef struct
 {

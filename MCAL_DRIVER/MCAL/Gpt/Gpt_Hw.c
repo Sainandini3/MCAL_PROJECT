@@ -50,16 +50,13 @@ Std_ReturnType Gpt_Hw_InitChannel(const Gpt_ChannelConfigType *ChannelPtr)
     {
         if (Gpt_HwRegisterMap[Index].GptChannelID==ChannelPtr->GptChannelID)
         {
-            *Gpt_HwRegisterMap[Index].ControlRegPtr|= (0U<<6);  //stop the timer
+            *Gpt_HwRegisterMap[Index].ControlRegPtr&= ~(1U<<T_R);  //stop the timer
 
-            *Gpt_HwRegisterMap[Index].ControlRegPtr =   (*Gpt_HwRegisterMap[Index].ControlRegPtr & ~(((1U<<3)-1)<<3 )) |  ((0U)&(1U<<3)-1)<<3;
+            *Gpt_HwRegisterMap[Index].ControlRegPtr =   (*Gpt_HwRegisterMap[Index].ControlRegPtr & ~(((1U<<3)-1)<<3 )) |  ((Timer_Mode)&(1U<<3)-1)<<3;
 
-            *Gpt_HwRegisterMap[Index].ControlRegPtr|= (0U<<7);  //up counter
-
-           // prescaler pending
-            *Gpt_HwRegisterMap[Index].ControlRegPtr = (*Gpt_HwRegisterMap[Index].ControlRegPtr & ~(((1U<<2)-1)<<11 )) | ((2U)&(1U<<2)-1)<<11;
-
-            *Gpt_HwRegisterMap[Index].CounterRegPtr=0u; //initialize the counter
+            *Gpt_HwRegisterMap[Index].ControlRegPtr&= ~(1U<<T_UD);  //up counter  clear the bit
+           //prescaler set in the MCU init
+            *Gpt_HwRegisterMap[Index].CounterRegPtr=0U; //initialize the counter
             return E_OK;
         }
     }
@@ -68,3 +65,7 @@ Std_ReturnType Gpt_Hw_InitChannel(const Gpt_ChannelConfigType *ChannelPtr)
 }
 
 
+Gpt_ValueType Gpt_Hw_GetT3Value(void)
+{
+   return T3&(0xFFFF);
+}
